@@ -1,0 +1,29 @@
+##########################################################################################
+#### read library & netlist
+##########################################################################################
+source -e -v ./0_Script/1_run_atpg_read_netlist.tcl
+##read library
+read_netlist -library ../../0_DesignKit/SAED32_EDK/lib/stdcell_rvt/verilog/saed32nm.tv
+ Begin reading netlist ( ../../0_DesignKit/SAED32_EDK/lib/stdcell_rvt/verilog/saed32nm.tv )...
+ Error: Unable to open read file "../../0_DesignKit/SAED32_EDK/lib/stdcell_rvt/verilog/saed32nm.tv". (M5)
+ Information: script './0_Script/1_run_atpg_read_netlist.tcl'
+	stopped at line 2 due to error. (CMD-081)
+
+Extended error info:
+
+    while executing
+"read_netlist -library ../../0_DesignKit/SAED32_EDK/lib/stdcell_rvt/verilog/saed32nm.tv"
+    (file "./0_Script/1_run_atpg_read_netlist.tcl" line 2)
+ -- End Extended Error Info
+ Information: script './0_Script/main.tcl'
+	stopped at line 8 due to error. (CMD-081)
+
+Extended error info:
+
+    while executing
+"read_netlist -library ../../0_DesignKit/SAED32_EDK/lib/stdcell_rvt/verilog/saed32nm.tv"
+    (file "./0_Script/1_run_atpg_read_netlist.tcl" line 2)
+    invoked from within
+"source -e -v ./0_Script/1_run_atpg_read_netlist.tcl"
+    (file "./0_Script/main.tcl" line 8)
+ -- End Extended Error Info

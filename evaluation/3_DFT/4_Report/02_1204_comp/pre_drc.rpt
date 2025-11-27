@@ -1,0 +1,70 @@
+In mode: all_dft...
+Information: Checking out the license 'DesignWare'. (SEC-104)
+  Pre-DFT DRC enabled
+Warning: Design 'ORCA' contains 5 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+
+Information: Starting test design rule checking. (TEST-222)
+  Loading test protocol
+  ...basic checks...
+  ...basic sequential cell checks...
+  	...checking for scan equivalents...
+  ...checking vector rules...
+  ...checking pre-dft rules...
+
+-----------------------------------------------------------------
+Begin Modeling violations...
+
+Warning: Cell I_CLOCK_GEN/I_PLL_PCI (PLL) is unknown (black box) because functionality for output pin CLK_1X is bad or incomplete. (TEST-451)
+Information: There are 11 other cells with the same violation. (TEST-171)
+
+Modeling violations completed...
+-----------------------------------------------------------------
+
+-----------------------------------------------------------------
+Begin Pre-DFT violations...
+
+ Warning: Clock sdr_clk connects to clock and data inputs (CLK/D) of DFF I_ORCA_TOP/I_SDRAM_IF/DQ_in_0_reg_15_. (D11-1)
+Information: There are 31 other cells with the same violation. (TEST-171)
+ Warning: Clock sdr_clk can capture new data on TE input CLK of DFF I_ORCA_TOP/I_SDRAM_IF/DQ_in_1_reg_15_. (D14-1)
+         Source of violation: input CLK of DFF I_ORCA_TOP/I_SDRAM_IF/sd_DQ_en_reg_15_.
+Information: There are 15 other cells with the same violation. (TEST-171)
+Warning: Clock gating cell I_ORCA_TOP/I_CONTEXT_MEM/clk_gate_ram_read_addr_reg/latch has unconnected test pin. (TEST-130)
+Information: There are 49 other cells with the same violation. (TEST-171)
+
+Pre-DFT violations completed...
+-----------------------------------------------------------------
+
+-----------------------------------------------------------------
+  DRC Report
+
+  Total violations: 160
+
+-----------------------------------------------------------------
+
+12 MODELING VIOLATIONS
+    12 Cell has unknown model violations (TEST-451)
+
+98 PRE-DFT VIOLATIONS
+    32 Clock feeding both clock and data input violations (D11)
+    16 Data path affected by clock captured by clock in trailing edge clock_port violations (D14)
+    50 Test pin of clock gating cell is unconnected violations (TEST-130)
+
+
+Warning: Violations occurred during test design rule checking. (TEST-124)
+
+-----------------------------------------------------------------
+  Sequential Cell Report
+
+  66 out of 3072 sequential cells have violations
+
+-----------------------------------------------------------------
+
+SEQUENTIAL CELLS WITH VIOLATIONS
+      *  50 cells are clock gating cells
+      *  16 cells have capture violations
+SEQUENTIAL CELLS WITHOUT VIOLATIONS
+      *  15 cells are valid non-scan cells
+      *2991 cells are valid scan cells
+
+Information: Test design rule checking completed. (TEST-123)
+1

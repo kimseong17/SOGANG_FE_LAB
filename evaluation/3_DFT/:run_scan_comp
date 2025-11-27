@@ -1,0 +1,13 @@
+#!/bin/csh -f
+
+#version setting
+setenv ver 03_1211_comp
+setenv date `date +%m_%d_%H_%M`; 
+setenv ver `date +%m_%d_%H_%M`; 
+source setup.sh
+
+mkdir -p 2_Output/$date; #if (! -e 2_Output/$date) mkdir 2_Output/$date;
+mkdir -p 3_Log/$date
+mkdir -p 4_Report/$date
+
+dc_shell -64  -f 0_Script/main_scan.tcl       | tee 3_Log/${date}/scan_dc.log;

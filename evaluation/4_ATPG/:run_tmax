@@ -1,0 +1,16 @@
+#!/bin/csh -f
+# atpg
+
+#setenv ver 03_1211_comp
+setenv top ORCA
+setenv scan_comp 1
+setenv ver `date +%m_%d`;
+setenv NET ../3_DFT/2_Output/09_18/ORCA_scan_comp.v
+source setup.sh
+
+mkdir -p 2_Output/$ver
+mkdir -p 3_Log/$ver
+mkdir -p 4_Report/$ver
+
+
+tmax -64 -tcl -shell ./0_Script/main.tcl | tee 3_Log/${ver}/atpg_dc.log

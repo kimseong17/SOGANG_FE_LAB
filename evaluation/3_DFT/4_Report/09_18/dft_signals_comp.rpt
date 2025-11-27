@@ -1,0 +1,68 @@
+ 
+****************************************
+Report : DFT signals
+Design : ORCA
+Version: V-2023.12-SP5-5
+Date   : Thu Sep 18 14:56:15 2025
+****************************************
+
+========================================
+TEST MODE: ScanCompression_mode
+VIEW     : Existing DFT
+========================================
+Port               SignalType          Active    Hookup    Timing    Usage
+----------         ----------          ------    ------    ------    -----
+test_mode          TestMode            1         -
+sys_clk            ScanMasterClock     1         -         P 100.0 R 45.0 F 55.0
+sys_clk            MasterClock         1         -         P 100.0 R 45.0 F 55.0
+sdr_clk            ScanMasterClock     1         -         P 100.0 R 45.0 F 55.0
+sdr_clk            MasterClock         1         -         P 100.0 R 45.0 F 55.0
+pclk               ScanMasterClock     1         -         P 100.0 R 45.0 F 55.0
+pclk               MasterClock         1         -         P 100.0 R 45.0 F 55.0
+prst_n             Reset               0         -         P 100.0 R 55.0 F 45.0
+pad[6]             TestMode            -         -
+sd_A[5]            ScanDataOut         -         -
+sd_A[4]            ScanDataOut         -         -
+sd_A[3]            ScanDataOut         -         -
+sd_A[2]            ScanDataOut         -         -
+sd_A[1]            ScanDataOut         -         -
+sd_A[0]            ScanDataOut         -         -
+pad[5]             ScanDataIn          -         -
+pad[4]             ScanDataIn          -         -
+pad[3]             ScanDataIn          -         -
+pad[2]             ScanDataIn          -         -
+pad[1]             ScanDataIn          -         -
+pad[0]             ScanDataIn          -         -
+scan_en            ScanEnable          1         -
+
+1
+ 
+****************************************
+Report : DFT signals
+Design : ORCA
+Version: V-2023.12-SP5-5
+Date   : Thu Sep 18 14:56:15 2025
+****************************************
+
+========================================
+TEST MODE: ScanCompression_mode
+VIEW     : Specification
+========================================
+Port               SignalType          Active    Hookup    Timing    Usage
+----------         ----------          ------    ------    ------    -----
+scan_en            ScanEnable          1         U_scan_en_iopad_AND/Y - -
+pad[0]             ScanDataIn          -         genblk2_0__pad_iopad/DOUT Delay 0.0 -
+sd_A[0]            ScanDataOut         -         SDRAM_A_Bus_0__sdram_A_iopad/DIN - -
+pad[1]             ScanDataIn          -         genblk2_1__pad_iopad/DOUT Delay 0.0 -
+sd_A[1]            ScanDataOut         -         SDRAM_A_Bus_1__sdram_A_iopad/DIN - -
+pad[2]             ScanDataIn          -         genblk2_2__pad_iopad/DOUT Delay 0.0 -
+sd_A[2]            ScanDataOut         -         SDRAM_A_Bus_2__sdram_A_iopad/DIN - -
+pad[3]             ScanDataIn          -         genblk2_3__pad_iopad/DOUT Delay 0.0 -
+sd_A[3]            ScanDataOut         -         SDRAM_A_Bus_3__sdram_A_iopad/DIN - -
+pad[4]             ScanDataIn          -         genblk2_4__pad_iopad/DOUT Delay 0.0 -
+sd_A[4]            ScanDataOut         -         SDRAM_A_Bus_4__sdram_A_iopad/DIN - -
+pad[5]             ScanDataIn          -         genblk2_5__pad_iopad/DOUT Delay 0.0 -
+sd_A[5]            ScanDataOut         -         SDRAM_A_Bus_5__sdram_A_iopad/DIN - -
+pad[6]             TestMode            1         genblk1_6__pad_iopad/DOUT - -
+
+1

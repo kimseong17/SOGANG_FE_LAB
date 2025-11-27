@@ -1,0 +1,137 @@
+Warning: Design 'ORCA' contains 5 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+
+Information: Starting test design rule checking. (TEST-222)
+Warning: Violations occurred during test design rule checking. (TEST-124)
+Information: Test design rule checking completed. (TEST-123)
+Architecting Scan Compression structures
+Warning: The max_length specification takes precedence over the chain_count specification for the ScanCompression_mode test mode. (TEST-1465)
+  Architecting Scan Chains
+Architecting Pipeline Structures 
+  Number of Head Pipeline Stages = 1
+  Number of Tail Pipeline Stages = 1
+Architecting scan compression mode ScanCompression_mode with base mode Internal_scan
+Architecting Load Decompressor (version 5.8)
+  Number of inputs/chains/internal modes = 6/31/4
+Architecting Unload compressor (version 5.8)
+  Number of outputs/chains = 6/31
+  Information: Compressor will have 100% x-tolerance
+
+****************************************
+Preview_dft report
+For    : 'Insert_dft' command
+Design : ORCA
+Version: V-2023.12-SP5-5
+Date   : Thu Sep 18 14:56:07 2025
+****************************************
+
+
+
+****************************************
+
+Current mode: Internal_scan
+****************************************
+
+Number of chains: 6
+Scan methodology: full_scan
+Scan style: multiplexed_flip_flop
+Clock domain: mix_clocks
+Scan enable: scan_en (hookup pin: U_scan_en_iopad_AND/Y, sense: non_inverted)
+
+Chain      Scan Ports (si --> so)        # of Cells   Inst/Chain               Clock (port, time, edge)
+-----      ----------------------        ----------   ----------               ------------------------
+S chain0   pad[0] -->  sd_A[0]                  502   I_ORCA_TOP/I_SDRAM_IF/DQ_in_1_reg_0_ (sdr_clk, 55.0, falling) 
+S chain1   pad[1] -->  sd_A[1]                  501   I_ORCA_TOP/I_SDRAM_IF/mega_shift_1_reg_29__6_ (sdr_clk, 55.0, falling) 
+                                                      I_ORCA_TOP/I_PARSER/r_pcmd_out_reg_0_ (pclk, 45.0, rising) 
+S chain2   pad[2] -->  sd_A[2]                  501   I_ORCA_TOP/I_PCI_CORE/mega_shift_reg_27__3_ (pclk, 45.0, rising) 
+S chain3   pad[3] -->  sd_A[3]                  501   I_ORCA_TOP/I_PCI_CORE/mega_shift_reg_58__8_ (pclk, 45.0, rising) 
+                                                      I_ORCA_TOP/I_RESET_BLOCK/sdram_rst_ff_reg (sdr_clk, 45.0, rising) 
+S chain4   pad[4] -->  sd_A[4]                  501   I_ORCA_TOP/I_SDRAM_IF/mega_shift_0_reg_21__8_ (sdr_clk, 45.0, rising) 
+                                                      I_ORCA_TOP/I_BLENDER/rem_blue_reg (sys_clk, 45.0, rising) 
+S chain5   pad[5] -->  sd_A[5]                  501   I_ORCA_TOP/I_BLENDER/s4_op1_reg_21_ (sys_clk, 45.0, rising) 
+
+
+****************************************
+
+Current mode: ScanCompression_mode
+****************************************
+
+Number of chains: 31
+Scan methodology: full_scan
+Scan style: multiplexed_flip_flop
+Clock domain: mix_clocks
+Scan enable: scan_en (hookup pin: U_scan_en_iopad_AND/Y, sense: non_inverted)
+
+Chain      Scan Ports (si --> so)        # of Cells   Inst/Chain               Clock (port, time, edge)
+-----      ----------------------        ----------   ----------               ------------------------
+S 1                                              97   (l) I_ORCA_TOP/I_SDRAM_IF/DQ_in_1_reg_0_ (sdr_clk, 55.0, falling) 
+S 2                                              97   (l) I_ORCA_TOP/I_SDRAM_IF/mega_shift_1_reg_4__1_ (sdr_clk, 55.0, falling) 
+S 3                                              97   (l) I_ORCA_TOP/I_SDRAM_IF/mega_shift_1_reg_10__2_ (sdr_clk, 55.0, falling) 
+S 4                                              97   (l) I_ORCA_TOP/I_SDRAM_IF/mega_shift_1_reg_16__3_ (sdr_clk, 55.0, falling) 
+S 5                                              97   (l) I_ORCA_TOP/I_SDRAM_IF/mega_shift_1_reg_22__4_ (sdr_clk, 55.0, falling) 
+S 6                                              97   (l) I_ORCA_TOP/I_SDRAM_IF/mega_shift_1_reg_28__5_ (sdr_clk, 55.0, falling) 
+                                                      I_ORCA_TOP/I_PARSER/r_pcmd_out_reg_0_ (pclk, 45.0, rising) 
+S 7                                              97   I_ORCA_TOP/I_PCI_CORE/mega_shift_reg_0__14_ (pclk, 45.0, rising) 
+S 8                                              97   I_ORCA_TOP/I_PCI_CORE/mega_shift_reg_6__15_ (pclk, 45.0, rising) 
+S 9                                              97   I_ORCA_TOP/I_PCI_CORE/mega_shift_reg_13__0_ (pclk, 45.0, rising) 
+S 10                                             97   I_ORCA_TOP/I_PCI_CORE/mega_shift_reg_19__1_ (pclk, 45.0, rising) 
+S 11                                             97   I_ORCA_TOP/I_PCI_CORE/mega_shift_reg_25__2_ (pclk, 45.0, rising) 
+S 12                                             97   I_ORCA_TOP/I_PCI_CORE/mega_shift_reg_31__3_ (pclk, 45.0, rising) 
+S 13                                             97   I_ORCA_TOP/I_PCI_CORE/mega_shift_reg_37__4_ (pclk, 45.0, rising) 
+S 14                                             97   I_ORCA_TOP/I_PCI_CORE/mega_shift_reg_43__5_ (pclk, 45.0, rising) 
+S 15                                             97   I_ORCA_TOP/I_PCI_CORE/mega_shift_reg_49__6_ (pclk, 45.0, rising) 
+S 16                                             97   I_ORCA_TOP/I_PCI_CORE/mega_shift_reg_55__7_ (pclk, 45.0, rising) 
+S 17                                             97   I_ORCA_TOP/I_PCI_CORE/pad_out_buf_reg_7_ (pclk, 45.0, rising) 
+                                                      I_ORCA_TOP/I_RESET_BLOCK/sdram_rst_ff_reg (sdr_clk, 45.0, rising) 
+S 18                                             97   I_ORCA_TOP/I_SDRAM_IF/control_bus_reg_3_ (sdr_clk, 45.0, rising) 
+S 19                                             97   I_ORCA_TOP/I_SDRAM_IF/mega_shift_0_reg_5__5_ (sdr_clk, 45.0, rising) 
+S 20                                             97   I_ORCA_TOP/I_SDRAM_IF/mega_shift_0_reg_11__6_ (sdr_clk, 45.0, rising) 
+S 21                                             97   I_ORCA_TOP/I_SDRAM_IF/mega_shift_0_reg_17__7_ (sdr_clk, 45.0, rising) 
+S 22                                             97   I_ORCA_TOP/I_SDRAM_IF/mega_shift_0_reg_23__8_ (sdr_clk, 45.0, rising) 
+S 23                                             97   I_ORCA_TOP/I_SDRAM_IF/mega_shift_0_reg_29__9_ (sdr_clk, 45.0, rising) 
+S 24                                             97   I_ORCA_TOP/I_SDRAM_WRITE_FIFO/SD_WFIFO_CTL/U2/almost_empty_int_reg (sdr_clk, 45.0, rising) 
+                                                      I_ORCA_TOP/I_BLENDER/rem_blue_reg (sys_clk, 45.0, rising) 
+S 25                                             97   I_ORCA_TOP/I_BLENDER/s1_op2_reg_3_ (sys_clk, 45.0, rising) 
+S 26                                             97   I_ORCA_TOP/I_BLENDER/s3_op1_reg_4_ (sys_clk, 45.0, rising) 
+S 27                                             97   I_ORCA_TOP/I_BLENDER/s4_op2_reg_5_ (sys_clk, 45.0, rising) 
+S 28                                             97   I_ORCA_TOP/I_PARSER/i_reg_reg_17_ (sys_clk, 45.0, rising) 
+S 29                                             97   I_ORCA_TOP/I_RISC_CORE/I_ALU/Lachd_Result_reg_8_ (sys_clk, 45.0, rising) 
+S 30                                             97   I_ORCA_TOP/I_RISC_CORE/I_INSTRN_LAT/Crnt_Instrn_2_reg_17_ (sys_clk, 45.0, rising) 
+S 31                                             97   I_ORCA_TOP/I_RISC_CORE/I_STACK_TOP/I2_STACK_MEM/Stack_Mem_reg_7__3_ (sys_clk, 45.0, rising) 
+
+
+ScanDataIn Ports:
+pad[0]
+pad[1]
+pad[2]
+pad[3]
+pad[4]
+pad[5]
+
+
+ScanDataOut Ports:
+sd_A[0]
+sd_A[1]
+sd_A[2]
+sd_A[3]
+sd_A[4]
+sd_A[5]
+
+================================
+Test Mode Controller Information
+================================
+
+Test Mode Controller Ports
+--------------------------
+test_mode: pad[6]
+
+Test Mode Controller Index (MSB --> LSB)
+----------------------------------------
+pad[6]
+
+Control signal value - Test Mode
+--------------------------------
+0 Internal_scan - InternalTest
+
+1 ScanCompression_mode - InternalTest
+
+1

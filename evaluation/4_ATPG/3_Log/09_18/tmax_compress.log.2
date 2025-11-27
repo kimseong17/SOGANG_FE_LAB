@@ -1,0 +1,101 @@
+ Slave ID = 2, PID = 592130
+ 
+ ***********************************************************
+ *  NOTICE:  The following DRC violations were previously  *
+ *  encountered. The presence of these violations is an    *
+ *  indicator that it is possible that the ATPG patterns   *
+ *  created during this process may fail in simulation.    *
+ *                                                         *
+ *  Rules:  N20 C8 C13                                     *
+ ***********************************************************
+ ATPG performed for stuck fault model using internal pattern source.
+ ---------------------------------------------------------------------
+ #patterns  #patterns     #faults     #ATPG faults  test      process
+ simulated  eff/total  detect/active  red/au/abort  coverage  CPU time
+ ---------  ---------  -------------  ------------  --------  --------
+ Begin deterministic ATPG: #collapsed_faults=105106, abort_limit=10...
+ Padding pattern data for X-tolerant fault detection was successfully created using 0 care bits.
+ Warning: Force values were changed for 8 bidis in 12 patterns. (M232)
+ 32          34    34     953   8214         0/0/0    90.79%      0.42
+ Warning: 4573 scancells were not observable due to compressor effects during simulation interval. (M598)
+ Warning: 334 shifts of 24 patterns used X tolerance modes during simulation interval. (M659)
+ 0-7/35 shifts were selected to use unshared compression modes during simulation interval.
+ 3 padding patterns were added during simulation interval.
+ Warning: Force values were changed for 7 bidis in 11 patterns. (M232)
+ 64          29    63     305   2331       15/17/2    95.20%      0.60
+ Warning: 3042 scancells were not observable due to compressor effects during simulation interval. (M598)
+ Warning: 660 shifts of 30 patterns used X tolerance modes during simulation interval. (M659)
+ 416-183/36 shifts were selected to use unshared compression modes during simulation interval.
+ 1 patterns were rejected for exceeding Capture Power during simulation interval (M834).
+ Local redundancy analysis results: #redundant_faults=55, CPU_time=0.00 sec
+ Warning: Force values were changed for 7 bidis in 13 patterns. (M232)
+ 96          27    90      42   1015       23/57/5    96.11%      0.64
+ Warning: 1037 scancells were not observable due to compressor effects during simulation interval. (M598)
+ Warning: 1358 shifts of 31 patterns used X tolerance modes during simulation interval. (M659)
+ 1004-349/0 shifts were selected to use unshared compression modes during simulation interval.
+ Warning: Force values were changed for 7 bidis in 16 patterns. (M232)
+ 128         21   111      16    613     27/102/12    96.25%      0.66
+ Warning: 324 scancells were not observable due to compressor effects during simulation interval. (M598)
+ Warning: 1331 shifts of 31 patterns used X tolerance modes during simulation interval. (M659)
+ 1009-321/0 shifts were selected to use unshared compression modes during simulation interval.
+ Warning: Force values were changed for 8 bidis in 24 patterns. (M232)
+ 160         22   133       6    309     39/154/27    96.34%      0.68
+ Warning: 370 scancells were not observable due to compressor effects during simulation interval. (M598)
+ Warning: 1058 shifts of 31 patterns used X tolerance modes during simulation interval. (M659)
+ 845-212/0 shifts were selected to use unshared compression modes during simulation interval.
+ 1 padding patterns were added during simulation interval.
+ Untestable analysis results: #faults=8, #UR_faults=0, #AU_faults=0, #aborted=3, #inferred=0/0, time=0.00 sec
+ Warning: Force values were changed for 7 bidis in 12 patterns. (M232)
+ 172          2   135       0    285     39/154/36    96.35%      0.70
+ Warning: 110 scancells were not observable due to compressor effects during simulation interval. (M598)
+ Warning: 326 shifts of 11 patterns used X tolerance modes during simulation interval. (M659)
+ 241-85/0 shifts were selected to use unshared compression modes during simulation interval.
+ Pattern merging terminated due to truncated interval.
+ Warning: Force values were changed for 7 bidis in 29 patterns. (M232)
+ Warning: 262 scancells were not observable due to compressor effects during simulation interval. (M598)
+ Warning: 648 shifts of 28 patterns used X tolerance modes during simulation interval. (M659)
+ 471-177/0 shifts were selected to use unshared compression modes during simulation interval.
+ Warning: 132 faults were unsuccessfully detected. (M136)
+ Warning: 5715 shifts of 186 patterns used X tolerance modes during ATPG process. (M658)
+ 3986-1334/71 shifts were selected to use unshared compression modes during ATPG process.
+ 4 padding patterns were added during ATPG process.
+ 10 faults were identified as detected by implication, test coverage is now 96.35%.
+ 
+      Collapsed Stuck Fault Summary Report
+ -----------------------------------------------
+ fault class                     code   #faults
+ ------------------------------  ----  ---------
+ Detected                         DT     126613
+ Possibly detected                PT        227
+ Undetectable                     UD       1288
+ ATPG untestable                  AU       4508
+ Not detected                     ND        174
+ -----------------------------------------------
+ total faults                            132810
+ test coverage                            96.35%
+ fault coverage                           95.42%
+ -----------------------------------------------
+            Pattern Summary Report
+ -----------------------------------------------
+ #internal patterns                         135
+     #basic_scan patterns                   135
+ -----------------------------------------------
+            CPU Usage Summary Report
+ -----------------------------------------------
+ Total CPU time                            0.72
+ -----------------------------------------------
+      Collapsed Stuck Fault Summary Report
+ -----------------------------------------------
+ fault class                     code   #faults
+ ------------------------------  ----  ---------
+ Detected                         DT     126613
+ Possibly detected                PT        227
+ Undetectable                     UD       1288
+ ATPG untestable                  AU       4508
+ Not detected                     ND        174
+ -----------------------------------------------
+ total faults                            132810
+ test coverage                            96.35%
+ fault coverage                           95.42%
+ -----------------------------------------------
+ Memory usage summary: total=77.13MB

@@ -1,0 +1,14 @@
+      Collapsed Stuck Fault Summary Report
+ -----------------------------------------------
+ fault class                     code   #faults
+ ------------------------------  ----  ---------
+ Detected                         DT     126617
+ Possibly detected                PT        222
+ Undetectable                     UD       1288
+ ATPG untestable                  AU       4510
+ Not detected                     ND        170
+ -----------------------------------------------
+ total faults                            132807
+ test coverage                            96.36%
+ fault coverage                           95.42%
+ -----------------------------------------------

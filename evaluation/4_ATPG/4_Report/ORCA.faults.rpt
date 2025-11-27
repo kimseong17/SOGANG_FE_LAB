@@ -1,0 +1,46 @@
+             Gate Summary Report
+ -----------------------------------------------
+ #primitives                              40600
+ #primary_inputs                             10
+ #primary_outputs                            17
+ #primary_bidis                              44
+ #DLATs                                      96
+    #TLAs                                    68
+    #nonscan                                  2
+    #scan                                    26
+ #DFFs                                     3019
+    #nonscan                                 12
+    #scan                                  3007
+ #BUSs                                       44
+ #BUFs                                     9730
+ #INVs                                     2064
+ #ANDs                                     4148
+ #NANDs                                     481
+ #ORs                                      2345
+ #NORs                                      185
+ #XORs                                     4008
+ #XNORs                                   10410
+ #TIEXs                                     298
+ #MUXs                                     3640
+ #TSDs                                       61
+ -----------------------------------------------
+      Collapsed Stuck Fault Summary Report
+ -----------------------------------------------
+ fault class                     code   #faults
+ ------------------------------  ----  ---------
+ Detected                         DT     126617
+ Possibly detected                PT        225
+ Undetectable                     UD       1288
+ ATPG untestable                  AU       4511
+ Not detected                     ND        169
+ -----------------------------------------------
+ total faults                            132810
+ test coverage                            96.36%
+ fault coverage                           95.42%
+ -----------------------------------------------
+            Pattern Summary Report
+ -----------------------------------------------
+ #internal patterns                         580
+     #basic_scan patterns                   580
+ -----------------------------------------------
+ Memory usage summary: total=77.13MB

@@ -1,0 +1,131 @@
+##########################################################################################
+#### read library & netlist
+##########################################################################################
+source -e -v ./0_Script/1_run_atpg_read_netlist.tcl
+##read library
+read_netlist -library ../SAED32_EDK/lib/stdcell_rvt/verilog/saed32nm.tv
+ Begin reading netlist ( ../SAED32_EDK/lib/stdcell_rvt/verilog/saed32nm.tv )...
+ End parsing Verilog file ../SAED32_EDK/lib/stdcell_rvt/verilog/saed32nm.tv with 0 errors.
+ End reading netlist: #modules=376, top=saed32_xbuf_lvt, #lines=30010, CPU_time=0.05 sec, Memory=2MB
+read_netlist -library ./tmax_model/saed32nm_std_io_fc.tv
+ Begin reading netlist ( ./tmax_model/saed32nm_std_io_fc.tv )...
+ End parsing Verilog file ./tmax_model/saed32nm_std_io_fc.tv with 0 errors.
+ End reading netlist: #modules=88, top=VSS_NS, #lines=1320, CPU_time=0.00 sec, Memory=0MB
+read_netlist -library ./tmax_model/common.v
+ Begin reading netlist ( ./tmax_model/common.v )...
+ End parsing Verilog file ./tmax_model/common.v with 0 errors.
+ End reading netlist: #modules=10, top=SSTL_NS_func, #lines=610, CPU_time=0.00 sec, Memory=0MB
+read_netlist -library ../SAED32_EDK/lib/pll/verilog/PLL.v -define TETRAMAX
+ Begin reading netlist ( ../SAED32_EDK/lib/pll/verilog/PLL.v )...
+ Warning: Rule N2 (unsupported construct) was violated 7 times.
+ End parsing Verilog file ../SAED32_EDK/lib/pll/verilog/PLL.v with 0 errors.
+ End reading netlist: #modules=1, top=PLL, #lines=108, CPU_time=0.00 sec, Memory=0MB
+#read_netlist -library ../../0_DesignKit/SAED32_EDK/lib/sram/verilog/saed32sram.tv
+##Declare black box
+set_build -black_box [list SRAM2RW64x32 SRAM2RW32x32 SRAM2RW128x16] 
+#set top design version
+set DESIGN_NAME ${top}
+ORCA
+##read netlist
+read_netlist $NET
+ Begin reading netlist ( ../3_DFT/2_Output/09_18/ORCA_scan_comp.v )...
+ End parsing Verilog file ../3_DFT/2_Output/09_18/ORCA_scan_comp.v with 0 errors.
+ End reading netlist: #modules=132, top=ORCA, #lines=37372, CPU_time=0.10 sec, Memory=11MB
+##########################################################################################
+####  Build
+##########################################################################################
+source -e -v ./0_Script/2_run_atpg_build.tcl
+## B12 : Ignore floating input error
+set_rules B12 ignore
+##set the parameters that control the learning process
+set_learning -atpg_equivalence
+##run build model
+run_build_model ${DESIGN_NAME}
+ ------------------------------------------------------------------------------
+ Begin build model for topcut = ORCA ...
+ ------------------------------------------------------------------------------
+ Begin flattening of 29071 instantiated modules, CPU_time=0.01 sec, Memory=4MB...
+ Unused primitives eliminated: 59744, pins lost: 2006
+ Primitives eliminated due to tied controlling input: 4934, pins lost: 44
+ Buffers eliminated: 14594, pins lost: 0
+ Inverters eliminated: 102, pins lost: 0
+ Gate structures remodeled as MUX: 570, pins lost: 0
+ Warning: There were 44 faultable pins lost due to tied gate optimizations. (M126)
+ There were 80514 primitives and 2050 faultable pins removed during model optimizations
+ Fanout-free region identification completed: #regions=11357, CPU time=0.00 sec.
+ Gate allocation completed: #primitives=40600, CPU_time=0.00 sec, freed=11MB
+ Number common input primitives=2346
+ Reorder_rank_list completed: CPU_time=0.00 sec
+ Gate re-allocation completed: #blocks=1, CPU_time=0.00 sec, freed=2MB
+ Ranking completed: #ranked_gates=37116, #feedback_paths=0, CPU time=0.00 sec.
+ Warning: Rule B6 (undriven module inout pin) was violated 4 times.
+ Warning: Rule B7 (undriven module output pin) was violated 208 times.
+ Warning: Rule B8 (unconnected module input pin) was violated 250 times.
+ Warning: Rule B9 (undriven module internal net) was violated 2 times.
+ Warning: Rule B10 (unconnected module internal net) was violated 620 times.
+ Warning: Rule B13 (undriven instance inout pin) was violated 6 times.
+ Warning: Rule B22 (dropped design view) was violated 2 times.
+ Warning: Rule N20 (underspecified UDP) was violated 3 times.
+ Build memory summary: peak=25MB, final=18MB, bytes/primitive=45
+ Build memory usage: primitives=9.8%, instances=21.0%, globals=67.2%, others=2.0%
+ End build model: #primitives=40600, CPU_time=0.09 sec, Memory=18MB
+ ------------------------------------------------------------------------------
+ Begin learning analyses...
+ Warning: 88 faults on bidi connections were nofaulted. (M28)
+ Begin common input learning...
+ Learned DLAT/DFF equivalences: #equivalences=0, CPU time=0.00 sec.
+ Learned tied gates: #OR=558
+ Learned gate types: #BUF=12
+ Learned relations: #equivalence=5290 (classes=2623)
+ Common input analysis completed: CPU time=0.00 sec.
+ Begin ATPG equivalence analysis: #sim_passes=32, #max_test_passes=5000 ...
+ Random simulation results: #pos_ties=273/56, #pos_equiv=2733 (#groups=489), CPU time=0.01 sec
+ ATPG learn analysis aborted after 5000 test generation analyses.
+ ATPG equivalence learning completed: #ties=1, #equiv=3, #abort=0/4967, CPU time=0.11 sec.
+ Implication learning completed: #learned implications=11397, #learned_tied=1, CPU time=0.01 sec.
+ Tied analysis completed: #tied_gates=633, #blocked_gates=70/0, #blocked_inputs=70
+ End learning analyses, total learning CPU time=0.13 sec.
+ ------------------------------------------------------------------------------
+##########################################################################################
+####  Drc
+##########################################################################################
+source -e -v ./0_Script/3_run_atpg_drc.tcl
+set_drc -allow_unstable_set_resets 
+set_drc -clock -dynamic -nodisturb_clock_grouping
+#set_drc -nodslave_remodel
+#set_drc -noshadows
+echo $scan_comp
+1
+##if scan compresssion mode, read compress_spf
+if {$scan_comp == "1" } {
+run_drc $compress_spf
+} else {
+run_drc $internal_spf
+}
+ ------------------------------------------------------------------------------
+ Begin scan design rules checking...
+ ------------------------------------------------------------------------------
+ Begin reading test protocol file ../3_DFT/2_Output//scan_comp.spf...
+ Error: Unable to open read file "../3_DFT/2_Output//scan_comp.spf". (M5)
+ Error: Design rules checking failed: cannot exit DRC command mode. (M100)
+ Information: script './0_Script/3_run_atpg_drc.tcl'
+	stopped at line 10 due to error. (CMD-081)
+
+Extended error info:
+
+    while executing
+"run_drc $compress_spf"
+    (file "./0_Script/3_run_atpg_drc.tcl" line 10)
+ -- End Extended Error Info
+ Information: script './0_Script/main.tcl'
+	stopped at line 16 due to error. (CMD-081)
+
+Extended error info:
+
+    while executing
+"run_drc $compress_spf"
+    (file "./0_Script/3_run_atpg_drc.tcl" line 10)
+    invoked from within
+"source -e -v ./0_Script/3_run_atpg_drc.tcl"
+    (file "./0_Script/main.tcl" line 16)
+ -- End Extended Error Info

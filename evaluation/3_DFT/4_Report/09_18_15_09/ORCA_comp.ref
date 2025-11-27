@@ -1,0 +1,40 @@
+Information: Updating graph... (UID-83)
+Warning: Design 'ORCA' contains 4 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+ 
+****************************************
+Report : reference
+Design : ORCA
+Version: V-2023.12-SP5-5
+Date   : Thu Sep 18 15:16:41 2025
+****************************************
+
+Attributes:
+    b - black box (unknown)
+   bo - allows boundary optimization
+    d - dont_touch
+   mo - map_only
+    h - hierarchical
+    n - noncombinational
+    r - removable
+    s - synthetic operator
+    u - contains unmapped logic
+
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+AND2X2_RVT         saed32rvt_ss0p95v125c     2.287296       1     2.287296
+B12I1025_NS        saed32io_fc_ss0p95v125c_2p25v  8000.000000      28 224000.000000 d, n
+B16I1025_NS        saed32io_fc_ss0p95v125c_2p25v  8000.000000      16 128000.000000 d, n
+CLOCK_GEN                     10913.433346       1  10913.433346  b, h
+D8I1025_NS         saed32io_fc_ss0p95v125c_2p25v  8000.000000      17 136000.000000 d, n
+I1025_NS           saed32io_fc_ss0p95v125c_2p25v  8000.000000      10 80000.000000 d
+INVX1_RVT          saed32rvt_ss0p95v125c     1.270720       1     1.270720
+INVX2_RVT          saed32rvt_ss0p95v125c     1.524864      25    38.121599
+INVX8_RVT          saed32rvt_ss0p95v125c     3.049728       1     3.049728
+IOPOWER                       240000.000000       1 240000.000000 b, h
+NAND2X0_RVT        saed32rvt_ss0p95v125c     1.524864       1     1.524864
+NBUFFX4_RVT        saed32rvt_ss0p95v125c     2.541440       4    10.165760
+NBUFFX32_RVT       saed32rvt_ss0p95v125c    10.674048       5    53.370242
+ORCA_TOP                      233858.577451       1 233858.577451 b, h, n
+-----------------------------------------------------------------------------
+Total 14 references                                 1052881.801006
+1

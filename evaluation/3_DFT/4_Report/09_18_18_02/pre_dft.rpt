@@ -1,0 +1,195 @@
+In mode: all_dft...
+Information: Checking out the license 'DesignWare'. (SEC-104)
+  Pre-DFT DRC enabled
+Information: Changed wire load model for 'SD_W_MUX' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'PCI_W_MUX' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SDRAM_WFIFO_DW01_sub_1_DW01_sub_2' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SDRAM_WFIFO_DW_inc_1' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_SDRAM_WFIFO_DW_FIFOCTL_IF_1_0' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SDRAM_WFIFO_DW_FIFOCTL_IF_1' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'SDRAM_WFIFO_DW01_sub_0_DW01_sub_1' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SDRAM_WFIFO_DW_inc_0' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_SDRAM_WFIFO_DW_FIFOCTL_IF_0_0' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SDRAM_WFIFO_DW_FIFOCTL_IF_0' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'SDRAM_WFIFO_DW_fifoctl_s2_sf_0' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'SDRAM_WFIFO' from '(none)' to '16000'. (OPT-170)
+Information: Changed wire load model for 'SDRAM_RFIFO_DW01_sub_1_DW01_sub_4' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SDRAM_RFIFO_DW_inc_1' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_SDRAM_RFIFO_DW_FIFOCTL_IF_1_0' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SDRAM_RFIFO_DW_FIFOCTL_IF_1_DW_FIFOCTL_IF_3' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'SDRAM_RFIFO_DW01_sub_0_DW01_sub_3' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SDRAM_RFIFO_DW_inc_0' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_SDRAM_RFIFO_DW_FIFOCTL_IF_0_0' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SDRAM_RFIFO_DW_FIFOCTL_IF_0_DW_FIFOCTL_IF_2' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'SDRAM_RFIFO_DW_fifoctl_s2_sf_0_DW_fifoctl_s2_sf_1' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'SDRAM_RFIFO' from '(none)' to '16000'. (OPT-170)
+Information: Changed wire load model for 'PCI_WFIFO_DW_inc_1' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_PCI_WFIFO_DW_FIFOCTL_IF_1_0' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'PCI_WFIFO_DW_FIFOCTL_IF_1_DW_FIFOCTL_IF_5' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'PCI_WFIFO_DW_inc_0' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_PCI_WFIFO_DW_FIFOCTL_IF_0_0' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'PCI_WFIFO_DW_FIFOCTL_IF_0_DW_FIFOCTL_IF_4' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'PCI_WFIFO_DW_fifoctl_s2_sf_0_DW_fifoctl_s2_sf_2' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'PCI_WFIFO' from '(none)' to '16000'. (OPT-170)
+Information: Changed wire load model for 'PCI_RFIFO_DW_inc_1' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_PCI_RFIFO_DW_FIFOCTL_IF_1_0' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'PCI_RFIFO_DW_FIFOCTL_IF_1_DW_FIFOCTL_IF_7' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'PCI_RFIFO_DW_inc_0' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_PCI_RFIFO_DW_FIFOCTL_IF_0_0' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'PCI_RFIFO_DW_FIFOCTL_IF_0_DW_FIFOCTL_IF_6' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'PCI_RFIFO_DW_fifoctl_s2_sf_0_DW_fifoctl_s2_sf_3' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'PCI_RFIFO' from '(none)' to '16000'. (OPT-170)
+Information: Changed wire load model for 'BLENDER_DW_mult_uns_1' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'BLENDER_DW_mult_uns_0' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'BLENDER_DW01_add_6_DW01_add_7' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'BLENDER_DW01_add_5_DW01_add_6' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'BLENDER_DW01_sub_1_DW01_sub_10' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'BLENDER_DW01_add_4_DW01_add_5' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'BLENDER_DW01_sub_0_DW01_sub_9' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'BLENDER_DW01_add_3_DW01_add_4' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'BLENDER_DW01_add_2_DW01_add_3' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'BLENDER_DW01_add_1_DW01_add_2' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'BLENDER_DW01_add_0_DW01_add_1' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'BLENDER' from '(none)' to '16000'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_25' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_26' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_2' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_3' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_4' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_5' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_6' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_7' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_8' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_9' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'STACK_MEM_1' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_27' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_28' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_10' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_11' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_12' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_13' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_14' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_15' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_16' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_17' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'STACK_MEM_2' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_29' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_0' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_18' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_19' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_20' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_21' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_22' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_23' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_24' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_1' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'STACK_MEM_0' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_FSM' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'STACK_FSM' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'STACK_TOP' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'REG_FILE' from '(none)' to '35000'. (OPT-170)
+Information: Changed wire load model for 'PRGRM_CNT_DW01_inc_0_DW01_inc_1' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_PRGRM_CNT' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'PRGRM_CNT' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'PRGRM_DECODE' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'PRGRM_FSM' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'PRGRM_CNT_TOP' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_INSTRN_LAT_1' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_INSTRN_LAT_2' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_INSTRN_LAT_3' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_INSTRN_LAT_0' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'INSTRN_LAT' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_DATA_PATH_1' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_DATA_PATH_2' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_DATA_PATH_0' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'DATA_PATH' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'CONTROL' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'ALU_DW01_inc_4' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'ALU_DW01_add_2' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'ALU_DW01_sub_2' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'ALU_DW01_inc_3' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'ALU_DW01_dec_1' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'ALU_DW01_add_3' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'ALU_DW01_sub_3' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_ALU_0' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'ALU' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'RISC_CORE' from '(none)' to '35000'. (OPT-170)
+Information: Changed wire load model for 'SDRAM_IF' from '(none)' to '70000'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_CONTEXT_MEM_1' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_CONTEXT_MEM_0' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'CONTEXT_MEM' from '(none)' to '70000'. (OPT-170)
+Information: Changed wire load model for 'PARSER' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'PCI_CORE' from '(none)' to '70000'. (OPT-170)
+Information: Changed wire load model for 'RESET_BLOCK' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'ORCA_TOP' from '(none)' to '280000'. (OPT-170)
+Information: Changed wire load model for 'CLKMUL' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'CLOCK_GEN' from '(none)' to '16000'. (OPT-170)
+Information: Changed wire load model for 'IOPOWER' from 'ForQA' to '280000'. (OPT-170)
+Information: Changed wire load model for 'ORCA' from 'ForQA' to '2000000'. (OPT-170)
+Warning: Design 'ORCA' contains 5 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+
+Information: Starting test design rule checking. (TEST-222)
+  Loading test protocol
+  ...basic checks...
+  ...basic sequential cell checks...
+  	...checking for scan equivalents...
+  ...checking vector rules...
+  ...checking pre-dft rules...
+
+-----------------------------------------------------------------
+Begin Modeling violations...
+
+Warning: Cell I_CLOCK_GEN/I_PLL_PCI (PLL) is unknown (black box) because functionality for output pin CLK_1X is bad or incomplete. (TEST-451)
+Information: There are 11 other cells with the same violation. (TEST-171)
+
+Modeling violations completed...
+-----------------------------------------------------------------
+
+-----------------------------------------------------------------
+Begin Pre-DFT violations...
+
+ Warning: Clock sdr_clk connects to clock and data inputs (CLK/D) of DFF I_ORCA_TOP/I_SDRAM_IF/DQ_in_0_reg_15_. (D11-1)
+Information: There are 31 other cells with the same violation. (TEST-171)
+ Warning: Clock sdr_clk can capture new data on TE input CLK of DFF I_ORCA_TOP/I_SDRAM_IF/DQ_in_1_reg_15_. (D14-1)
+         Source of violation: input CLK of DFF I_ORCA_TOP/I_SDRAM_IF/sd_DQ_en_reg_15_.
+Information: There are 15 other cells with the same violation. (TEST-171)
+Warning: Clock gating cell I_ORCA_TOP/I_CONTEXT_MEM/clk_gate_ram_read_addr_reg/latch has unconnected test pin. (TEST-130)
+Information: There are 49 other cells with the same violation. (TEST-171)
+
+Pre-DFT violations completed...
+-----------------------------------------------------------------
+
+-----------------------------------------------------------------
+  DRC Report
+
+  Total violations: 160
+
+-----------------------------------------------------------------
+
+12 MODELING VIOLATIONS
+    12 Cell has unknown model violations (TEST-451)
+
+98 PRE-DFT VIOLATIONS
+    32 Clock feeding both clock and data input violations (D11)
+    16 Data path affected by clock captured by clock in trailing edge clock_port violations (D14)
+    50 Test pin of clock gating cell is unconnected violations (TEST-130)
+
+
+Warning: Violations occurred during test design rule checking. (TEST-124)
+
+-----------------------------------------------------------------
+  Sequential Cell Report
+
+  66 out of 3072 sequential cells have violations
+
+-----------------------------------------------------------------
+
+SEQUENTIAL CELLS WITH VIOLATIONS
+      *  50 cells are clock gating cells
+      *  16 cells have capture violations
+SEQUENTIAL CELLS WITHOUT VIOLATIONS
+      *  15 cells are valid non-scan cells
+      *2991 cells are valid scan cells
+
+Information: Test design rule checking completed. (TEST-123)
+1

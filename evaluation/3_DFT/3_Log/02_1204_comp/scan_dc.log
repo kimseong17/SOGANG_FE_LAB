@@ -1,0 +1,797 @@
+
+                           Design Compiler Graphical 
+                                 DC Ultra (TM)
+                                  DFTMAX (TM)
+                              Power Compiler (TM)
+                                 DesignWare (R)
+                                 DC Expert (TM)
+                               Design Vision (TM)
+                               HDL Compiler (TM)
+                               VHDL Compiler (TM)
+                                  DFT Compiler
+                               Design Compiler(R)
+
+               Version U-2022.12-SP7 for linux64 - Oct 10, 2023 
+
+                    Copyright (c) 1988 - 2023 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+Initializing...
+Current time:       Mon Dec  4 11:40:17 2023
+Hostname:           us01odcvde42722
+CPU Model:          Intel(R) Xeon(R) Gold 5218R CPU @ 2.10GHz
+CPU Details:        Cores = 2 : Sockets = 1 : Cache Size = 28160 KB : Freq = 2.10 GHz
+OS:                 Linux 3.10.0-1160.31.1.el7.x86_64
+RAM:                 15 GB (Free   0 GB)
+Swap:                 3 GB (Free   3 GB)
+Work Filesystem:    /slowfs/dgscratch1 mounted to us01cm12-t2-lif9:/DGSCRATCH1/dgscratch1
+Tmp Filesystem:     / mounted to /dev/xvda3
+Work Disk:          10240 GB (Free 754 GB)
+Tmp Disk:            34 GB (Free  21 GB)
+
+CPU Load: 109%, Ram Free: 0 GB, Swap Free: 3 GB, Work Disk Free: 754 GB, Tmp Disk Free: 21 GB
+dc_shell> echo $ver
+Error: can't read "ver": no such variable
+	Use error_info for more info. (CMD-013)
+dc_shell> set ver [getenv ver]
+02_1204_comp
+dc_shell> set ver [getenv ver][11Gecho $ver[K
+02_1204_comp
+dc_shell> source -e -v ./.synopsys_dc.setup
+##########################################################################################
+# User-defined variables for logical library, RTL setup
+##########################################################################################
+set lib_rvt 	"../../0_DesignKit/SAED32_EDK/lib/stdcell_rvt/db_nldm" 	;#  Logic cell library directory
+../../0_DesignKit/SAED32_EDK/lib/stdcell_rvt/db_nldm
+set lib_hvt 	"../../0_DesignKit/SAED32_EDK/lib/stdcell_hvt/db_nldm" 	;#  Logic cell library directory
+../../0_DesignKit/SAED32_EDK/lib/stdcell_hvt/db_nldm
+set lib_lvt 	"../../0_DesignKit/SAED32_EDK/lib/stdcell_lvt/db_nldm" 	;#  Logic cell library directory
+../../0_DesignKit/SAED32_EDK/lib/stdcell_lvt/db_nldm
+set lib_io 	"../../0_DesignKit/SAED32_EDK/lib/io_std/db_nldm" 	;#  IO library directory
+../../0_DesignKit/SAED32_EDK/lib/io_std/db_nldm
+set lib_mem 	"../../0_DesignKit/SAED32_EDK/lib/sram/db_nldm" 	;#  Memory library directory
+../../0_DesignKit/SAED32_EDK/lib/sram/db_nldm
+set lib_pll 	"../../0_DesignKit/SAED32_EDK/lib/pll/db_nldm" 		;#  PLL library directory
+../../0_DesignKit/SAED32_EDK/lib/pll/db_nldm
+######################################################################
+# Search path Settings
+######################################################################
+set search_path ". $lib_rvt \
+		$lib_hvt \
+		$lib_lvt \
+		$lib_io \
+		$lib_mem \
+		$lib_pll \
+		"
+. ../../0_DesignKit/SAED32_EDK/lib/stdcell_rvt/db_nldm  ../../0_DesignKit/SAED32_EDK/lib/stdcell_hvt/db_nldm  ../../0_DesignKit/SAED32_EDK/lib/stdcell_lvt/db_nldm  ../../0_DesignKit/SAED32_EDK/lib/io_std/db_nldm  ../../0_DesignKit/SAED32_EDK/lib/sram/db_nldm  ../../0_DesignKit/SAED32_EDK/lib/pll/db_nldm  
+##########################################################################################
+# Target library setup
+##########################################################################################
+set target_library "saed32rvt_ss0p95v125c.db"
+saed32rvt_ss0p95v125c.db
+##########################################################################################
+# Link library setup
+##########################################################################################
+set link_library "* $target_library \
+		saed32io_fc_ss0p95v125c_2p25v.db \
+		saed32pll_ss0p95v125c_2p25v.db \
+		saed32sram_ss0p95v125c.db \
+		dw_foundation.sldb"
+* saed32rvt_ss0p95v125c.db  saed32io_fc_ss0p95v125c_2p25v.db  saed32pll_ss0p95v125c_2p25v.db  saed32sram_ss0p95v125c.db  dw_foundation.sldb
+##########################################################################################
+# User setup
+##########################################################################################
+define_design_lib work -path "./work"
+1
+set hdlin_enable_rtldrc_info true
+true
+set hdlin_enable_presto_for_vl true
+true
+true
+dc_shell> read_verilog ../2_Synthesis/2_Output/mapped/ORCA_gate.v
+Loading db file '/slowfs/dgscratch1/asic/ASIC_Project/0_DesignKit/SAED32_EDK/lib/stdcell_rvt/db_nldm/saed32rvt_ss0p95v125c.db'
+Loading db file '/slowfs/dgscratch1/asic/ASIC_Project/0_DesignKit/SAED32_EDK/lib/io_std/db_nldm/saed32io_fc_ss0p95v125c_2p25v.db'
+Loading db file '/slowfs/dgscratch1/asic/ASIC_Project/0_DesignKit/SAED32_EDK/lib/pll/db_nldm/saed32pll_ss0p95v125c_2p25v.db'
+Loading db file '/slowfs/dgscratch1/asic/ASIC_Project/0_DesignKit/SAED32_EDK/lib/sram/db_nldm/saed32sram_ss0p95v125c.db'
+Loading db file '/global/apps/syn_2022.12-SP7/libraries/syn/dw_foundation.sldb'
+Loading db file '/global/apps/syn_2022.12-SP7/libraries/syn/gtech.db'
+Loading db file '/global/apps/syn_2022.12-SP7/libraries/syn/standard.sldb'
+  Loading link library 'saed32rvt_ss0p95v125c'
+  Loading link library 'saed32io_fc_ss0p95v125c_2p25v'
+  Loading link library 'saed32pll_ss0p95v125c_2p25v'
+  Loading link library 'saed32sram_ss0p95v125c'
+  Loading link library 'gtech'
+Loading verilog file '/slowfs/dgscratch1/asic/ASIC_Project/1_FrontEnd/2_Synthesis/2_Output/mapped/ORCA_gate.v'
+Detecting input file type automatically (-rtl or -netlist).
+Running DC verilog reader
+Performing 'read' command.
+Compiling source file /slowfs/dgscratch1/asic/ASIC_Project/1_FrontEnd/2_Synthesis/2_Output/mapped/ORCA_gate.v
+Reading with netlist reader (equivalent to -netlist option).
+Verilog netlist reader completed successfully.
+Current design is now '/slowfs/dgscratch1/asic/ASIC_Project/1_FrontEnd/2_Synthesis/2_Output/mapped/IOPOWER.db:IOPOWER'
+Loaded 125 designs.
+Current design is 'IOPOWER'.
+IOPOWER CLKMUL CLOCK_GEN RESET_BLOCK PCI_CORE PARSER SNPS_CLOCK_GATE_HIGH_CONTEXT_MEM_0 SNPS_CLOCK_GATE_HIGH_CONTEXT_MEM_1 CONTEXT_MEM SDRAM_IF SNPS_CLOCK_GATE_HIGH_ALU_0 ALU_DW01_sub_3 ALU_DW01_add_3 ALU_DW01_dec_1 ALU_DW01_inc_3 ALU_DW01_sub_2 ALU_DW01_add_2 ALU_DW01_inc_4 ALU CONTROL SNPS_CLOCK_GATE_HIGH_DATA_PATH_0 SNPS_CLOCK_GATE_HIGH_DATA_PATH_2 SNPS_CLOCK_GATE_HIGH_DATA_PATH_1 DATA_PATH SNPS_CLOCK_GATE_HIGH_INSTRN_LAT_0 SNPS_CLOCK_GATE_HIGH_INSTRN_LAT_3 SNPS_CLOCK_GATE_HIGH_INSTRN_LAT_2 SNPS_CLOCK_GATE_HIGH_INSTRN_LAT_1 INSTRN_LAT PRGRM_FSM PRGRM_DECODE SNPS_CLOCK_GATE_HIGH_PRGRM_CNT PRGRM_CNT_DW01_inc_0_DW01_inc_1 PRGRM_CNT PRGRM_CNT_TOP REG_FILE SNPS_CLOCK_GATE_HIGH_STACK_FSM STACK_FSM SNPS_CLOCK_GATE_HIGH_STACK_MEM_1 SNPS_CLOCK_GATE_HIGH_STACK_MEM_24 SNPS_CLOCK_GATE_HIGH_STACK_MEM_23 SNPS_CLOCK_GATE_HIGH_STACK_MEM_22 SNPS_CLOCK_GATE_HIGH_STACK_MEM_21 SNPS_CLOCK_GATE_HIGH_STACK_MEM_20 SNPS_CLOCK_GATE_HIGH_STACK_MEM_19 SNPS_CLOCK_GATE_HIGH_STACK_MEM_18 SNPS_CLOCK_GATE_HIGH_STACK_MEM_0 SNPS_CLOCK_GATE_HIGH_STACK_MEM_29 STACK_MEM_0 SNPS_CLOCK_GATE_HIGH_STACK_MEM_17 SNPS_CLOCK_GATE_HIGH_STACK_MEM_16 SNPS_CLOCK_GATE_HIGH_STACK_MEM_15 SNPS_CLOCK_GATE_HIGH_STACK_MEM_14 SNPS_CLOCK_GATE_HIGH_STACK_MEM_13 SNPS_CLOCK_GATE_HIGH_STACK_MEM_12 SNPS_CLOCK_GATE_HIGH_STACK_MEM_11 SNPS_CLOCK_GATE_HIGH_STACK_MEM_10 SNPS_CLOCK_GATE_HIGH_STACK_MEM_28 SNPS_CLOCK_GATE_HIGH_STACK_MEM_27 STACK_MEM_2 SNPS_CLOCK_GATE_HIGH_STACK_MEM_9 SNPS_CLOCK_GATE_HIGH_STACK_MEM_8 SNPS_CLOCK_GATE_HIGH_STACK_MEM_7 SNPS_CLOCK_GATE_HIGH_STACK_MEM_6 SNPS_CLOCK_GATE_HIGH_STACK_MEM_5 SNPS_CLOCK_GATE_HIGH_STACK_MEM_4 SNPS_CLOCK_GATE_HIGH_STACK_MEM_3 SNPS_CLOCK_GATE_HIGH_STACK_MEM_2 SNPS_CLOCK_GATE_HIGH_STACK_MEM_26 SNPS_CLOCK_GATE_HIGH_STACK_MEM_25 STACK_MEM_1 STACK_TOP RISC_CORE BLENDER_DW01_add_0_DW01_add_1 BLENDER_DW01_add_1_DW01_add_2 BLENDER_DW01_add_2_DW01_add_3 BLENDER_DW01_add_3_DW01_add_4 BLENDER_DW01_sub_0_DW01_sub_9 BLENDER_DW01_add_4_DW01_add_5 BLENDER_DW01_sub_1_DW01_sub_10 BLENDER_DW01_add_5_DW01_add_6 BLENDER_DW01_add_6_DW01_add_7 BLENDER_DW_mult_uns_0 BLENDER_DW_mult_uns_1 BLENDER SNPS_CLOCK_GATE_HIGH_PCI_RFIFO_DW_FIFOCTL_IF_0_0 PCI_RFIFO_DW_inc_0 PCI_RFIFO_DW_FIFOCTL_IF_0_DW_FIFOCTL_IF_6 SNPS_CLOCK_GATE_HIGH_PCI_RFIFO_DW_FIFOCTL_IF_1_0 PCI_RFIFO_DW_inc_1 PCI_RFIFO_DW_FIFOCTL_IF_1_DW_FIFOCTL_IF_7 PCI_RFIFO_DW_fifoctl_s2_sf_0_DW_fifoctl_s2_sf_3 PCI_RFIFO SNPS_CLOCK_GATE_HIGH_PCI_WFIFO_DW_FIFOCTL_IF_0_0 PCI_WFIFO_DW_inc_0 PCI_WFIFO_DW_FIFOCTL_IF_0_DW_FIFOCTL_IF_4 SNPS_CLOCK_GATE_HIGH_PCI_WFIFO_DW_FIFOCTL_IF_1_0 PCI_WFIFO_DW_inc_1 PCI_WFIFO_DW_FIFOCTL_IF_1_DW_FIFOCTL_IF_5 PCI_WFIFO_DW_fifoctl_s2_sf_0_DW_fifoctl_s2_sf_2 PCI_WFIFO SNPS_CLOCK_GATE_HIGH_SDRAM_RFIFO_DW_FIFOCTL_IF_0_0 SDRAM_RFIFO_DW_inc_0 SDRAM_RFIFO_DW01_sub_0_DW01_sub_3 SDRAM_RFIFO_DW_FIFOCTL_IF_0_DW_FIFOCTL_IF_2 SNPS_CLOCK_GATE_HIGH_SDRAM_RFIFO_DW_FIFOCTL_IF_1_0 SDRAM_RFIFO_DW_inc_1 SDRAM_RFIFO_DW01_sub_1_DW01_sub_4 SDRAM_RFIFO_DW_FIFOCTL_IF_1_DW_FIFOCTL_IF_3 SDRAM_RFIFO_DW_fifoctl_s2_sf_0_DW_fifoctl_s2_sf_1 SDRAM_RFIFO SNPS_CLOCK_GATE_HIGH_SDRAM_WFIFO_DW_FIFOCTL_IF_0_0 SDRAM_WFIFO_DW_inc_0 SDRAM_WFIFO_DW01_sub_0_DW01_sub_1 SDRAM_WFIFO_DW_FIFOCTL_IF_0 SNPS_CLOCK_GATE_HIGH_SDRAM_WFIFO_DW_FIFOCTL_IF_1_0 SDRAM_WFIFO_DW_inc_1 SDRAM_WFIFO_DW01_sub_1_DW01_sub_2 SDRAM_WFIFO_DW_FIFOCTL_IF_1 SDRAM_WFIFO_DW_fifoctl_s2_sf_0 SDRAM_WFIFO PCI_W_MUX SD_W_MUX ORCA_TOP ORCA
+dc_shell> cur
+current_design        current_dft_partition current_mw_lib        current_test_mode     
+current_design_name   current_instance      current_scenario      
+dc_shell> current_de
+current_design      current_design_name 
+dc_shell> current_design
+Current design is 'IOPOWER'.
+{IOPOWER}
+dc_shell> current_design ORCA
+Current design is 'ORCA'.
+{ORCA}
+dc_shell> current_design ORCA[25G[K
+Current design is 'ORCA'.
+{ORCA}
+dc_shell> link
+
+  Linking design 'ORCA'
+  Using the following designs and libraries:
+  --------------------------------------------------------------------------
+  * (125 designs)             /slowfs/dgscratch1/asic/ASIC_Project/1_FrontEnd/2_Synthesis/2_Output/mapped/ORCA.db, etc
+  saed32rvt_ss0p95v125c (library) /slowfs/dgscratch1/asic/ASIC_Project/0_DesignKit/SAED32_EDK/lib/stdcell_rvt/db_nldm/saed32rvt_ss0p95v125c.db
+  saed32io_fc_ss0p95v125c_2p25v (library) /slowfs/dgscratch1/asic/ASIC_Project/0_DesignKit/SAED32_EDK/lib/io_std/db_nldm/saed32io_fc_ss0p95v125c_2p25v.db
+  saed32pll_ss0p95v125c_2p25v (library) /slowfs/dgscratch1/asic/ASIC_Project/0_DesignKit/SAED32_EDK/lib/pll/db_nldm/saed32pll_ss0p95v125c_2p25v.db
+  saed32sram_ss0p95v125c (library) /slowfs/dgscratch1/asic/ASIC_Project/0_DesignKit/SAED32_EDK/lib/sram/db_nldm/saed32sram_ss0p95v125c.db
+  dw_foundation.sldb (library) /global/apps/syn_2022.12-SP7/libraries/syn/dw_foundation.sldb
+
+1
+dc_shell> set test_default_period 100
+100
+dc_shell> set test_default_bidir_delay 0
+0
+dc_shell> set test_default_delay 0
+0
+dc_shell> set test_default_strobe 40
+40
+dc_shell> 
+dc_shell> set test_enable_dft_drc true
+true
+dc_shell> set test_stil_netlist_format verilog
+verilog
+dc_shell> set_auto_disable_drc_nets -scan true
+1
+dc_shell> set_fix_multiple_port_nets -all -buffer_constants [find design "*"]
+1
+dc_shell> set verilogout_no_tri true
+true
+dc_shell> set test_dft_drc_ungate_clocks "true"
+true
+dc_shell> set power_cg_auto_indentify true
+true
+dc_shell> set_dft_configuration -connect_clock_gating enable
+Accepted dft configuration specification.
+1
+dc_shell> set_dft_clock_gating_pin [get_cells -hier -filter "ref_name =~ CGL*"] -control_signal ScanEnable -pin_na me SE
+Accepted clock gating pin specification
+1
+dc_shell> 
+dc_shell> set_scan_element false [get_cell -hier -filter "ref_name =~ LATCH*"]
+1
+dc_shell> set_scan_element false [get_cell -hier -filter "ref_name =~ LATCH*"]
+1
+dc_shell> set_dft_insertion_configuration -synthesis_optimization none -preserve_design_name true
+Accepted insert_dft configuration specification.
+1
+dc_shell> set_dft_location I_ORCA_TOP/U_SNPS_DFT_LOGIC
+Warning: Specified hierarchy name 'I_ORCA_TOP/U_SNPS_DFT_LOGIC' doesn't exist in the current design 'ORCA'; it will be created. (UIT-1112)
+Accepted DFT location specification.
+1
+dc_shell> set iopad_list [get_cell -filter "full_name =~ *scan_en* && pad_cell == true"]
+{scan_en_iopad}
+dc_shell> report_c[Kcell -con-v[K[K -ver scan_en_iopad
+Information: Changed wire load model for 'SD_W_MUX' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'PCI_W_MUX' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SDRAM_WFIFO_DW01_sub_1_DW01_sub_2' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SDRAM_WFIFO_DW_inc_1' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_SDRAM_WFIFO_DW_FIFOCTL_IF_1_0' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SDRAM_WFIFO_DW_FIFOCTL_IF_1' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'SDRAM_WFIFO_DW01_sub_0_DW01_sub_1' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SDRAM_WFIFO_DW_inc_0' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_SDRAM_WFIFO_DW_FIFOCTL_IF_0_0' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SDRAM_WFIFO_DW_FIFOCTL_IF_0' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'SDRAM_WFIFO_DW_fifoctl_s2_sf_0' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'SDRAM_WFIFO' from '(none)' to '16000'. (OPT-170)
+Information: Changed wire load model for 'SDRAM_RFIFO_DW01_sub_1_DW01_sub_4' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SDRAM_RFIFO_DW_inc_1' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_SDRAM_RFIFO_DW_FIFOCTL_IF_1_0' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SDRAM_RFIFO_DW_FIFOCTL_IF_1_DW_FIFOCTL_IF_3' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'SDRAM_RFIFO_DW01_sub_0_DW01_sub_3' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SDRAM_RFIFO_DW_inc_0' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_SDRAM_RFIFO_DW_FIFOCTL_IF_0_0' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SDRAM_RFIFO_DW_FIFOCTL_IF_0_DW_FIFOCTL_IF_2' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'SDRAM_RFIFO_DW_fifoctl_s2_sf_0_DW_fifoctl_s2_sf_1' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'SDRAM_RFIFO' from '(none)' to '16000'. (OPT-170)
+Information: Changed wire load model for 'PCI_WFIFO_DW_inc_1' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_PCI_WFIFO_DW_FIFOCTL_IF_1_0' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'PCI_WFIFO_DW_FIFOCTL_IF_1_DW_FIFOCTL_IF_5' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'PCI_WFIFO_DW_inc_0' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_PCI_WFIFO_DW_FIFOCTL_IF_0_0' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'PCI_WFIFO_DW_FIFOCTL_IF_0_DW_FIFOCTL_IF_4' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'PCI_WFIFO_DW_fifoctl_s2_sf_0_DW_fifoctl_s2_sf_2' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'PCI_WFIFO' from '(none)' to '16000'. (OPT-170)
+Information: Changed wire load model for 'PCI_RFIFO_DW_inc_1' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_PCI_RFIFO_DW_FIFOCTL_IF_1_0' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'PCI_RFIFO_DW_FIFOCTL_IF_1_DW_FIFOCTL_IF_7' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'PCI_RFIFO_DW_inc_0' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_PCI_RFIFO_DW_FIFOCTL_IF_0_0' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'PCI_RFIFO_DW_FIFOCTL_IF_0_DW_FIFOCTL_IF_6' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'PCI_RFIFO_DW_fifoctl_s2_sf_0_DW_fifoctl_s2_sf_3' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'PCI_RFIFO' from '(none)' to '16000'. (OPT-170)
+Information: Changed wire load model for 'BLENDER_DW_mult_uns_1' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'BLENDER_DW_mult_uns_0' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'BLENDER_DW01_add_6_DW01_add_7' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'BLENDER_DW01_add_5_DW01_add_6' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'BLENDER_DW01_sub_1_DW01_sub_10' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'BLENDER_DW01_add_4_DW01_add_5' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'BLENDER_DW01_sub_0_DW01_sub_9' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'BLENDER_DW01_add_3_DW01_add_4' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'BLENDER_DW01_add_2_DW01_add_3' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'BLENDER_DW01_add_1_DW01_add_2' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'BLENDER_DW01_add_0_DW01_add_1' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'BLENDER' from '(none)' to '16000'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_25' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_26' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_2' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_3' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_4' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_5' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_6' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_7' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_8' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_9' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'STACK_MEM_1' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_27' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_28' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_10' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_11' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_12' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_13' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_14' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_15' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_16' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_17' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'STACK_MEM_2' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_29' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_0' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_18' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_19' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_20' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_21' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_22' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_23' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_24' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_MEM_1' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'STACK_MEM_0' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_STACK_FSM' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'STACK_FSM' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'STACK_TOP' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'REG_FILE' from '(none)' to '35000'. (OPT-170)
+Information: Changed wire load model for 'PRGRM_CNT_DW01_inc_0_DW01_inc_1' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_PRGRM_CNT' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'PRGRM_CNT' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'PRGRM_DECODE' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'PRGRM_FSM' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'PRGRM_CNT_TOP' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_INSTRN_LAT_1' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_INSTRN_LAT_2' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_INSTRN_LAT_3' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_INSTRN_LAT_0' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'INSTRN_LAT' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_DATA_PATH_1' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_DATA_PATH_2' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_DATA_PATH_0' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'DATA_PATH' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'CONTROL' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'ALU_DW01_inc_4' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'ALU_DW01_add_2' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'ALU_DW01_sub_2' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'ALU_DW01_inc_3' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'ALU_DW01_dec_1' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'ALU_DW01_add_3' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'ALU_DW01_sub_3' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_ALU_0' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'ALU' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'RISC_CORE' from '(none)' to '35000'. (OPT-170)
+Information: Changed wire load model for 'SDRAM_IF' from '(none)' to '70000'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_CONTEXT_MEM_1' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'SNPS_CLOCK_GATE_HIGH_CONTEXT_MEM_0' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'CONTEXT_MEM' from '(none)' to '70000'. (OPT-170)
+Information: Changed wire load model for 'PARSER' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'PCI_CORE' from '(none)' to '70000'. (OPT-170)
+Information: Changed wire load model for 'RESET_BLOCK' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'ORCA_TOP' from '(none)' to '280000'. (OPT-170)
+Information: Changed wire load model for 'CLKMUL' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'CLOCK_GEN' from '(none)' to '16000'. (OPT-170)
+Information: Changed wire load model for 'IOPOWER' from 'ForQA' to '280000'. (OPT-170)
+Information: Changed wire load model for 'ORCA' from 'ForQA' to '2000000'. (OPT-170)
+Warning: Reference PLL contains internal pins with clock attribute. (TIM-103)
+Information: Updating graph... (UID-83)
+Warning: Design 'ORCA' contains 5 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+ 
+****************************************
+Report : cell
+        -connections
+        -verbose
+Design : ORCA
+Version: U-2022.12-SP7
+Date   : Mon Dec  4 11:50:07 2023
+****************************************
+
+
+Connections for cell 'scan_en_iopad':
+    Reference:          I1025_NS
+    Library:            saed32io_fc_ss0p95v125c_2p25v
+    Area:               8000
+    dont_touch:         TRUE           
+
+    Input Pins          Net            Net Driver Pins   Driver Pin Type
+    ----------------    ------------   ----------------  ----------------
+    PADIO               scan_en        scan_en           Input Port
+    R_EN                *Logic1*       Logic1/**logic_1**
+                                                         Logic One
+
+    Output Pins         Net            Net Load Pins     Load Pin Type
+[7m--More--[0m[A
+[K    ----------------    ------------   ----------------  ----------------
+    DOUT
+1
+dc_shell> foreach_in_collection itr $iopad_list {
+[K[11Gset flist [get_attribute [get_cells $itr] full_name]
+[K[11Gset plist [get_attribute [get_pins -of [get_cell $flist] -filter "pin_direction == out"] full_name]
+[K[11Gset nlist [get_attribute [get_nets -of [get_pins $plist]] full_name]
+[K[11Gcreate_cell U_${flist}_AND [get_lib_cells */AND2X2_RVT]
+[K[11Gdisconnect_net $nlist [get_pins $plist]
+[K[11Gconnect_pin -from [get_pins $plist] -to [get_pins U_${flist}_AND/A1]
+[K[11Gconnect_pin -from [get_pins test_mode_iopad/DOUT] -to [get_pins U_${flist}_AND/A2]
+[K[11Gconnect_net $nlist [get_pins U_${flist}_AND/Y] 
+[K[11G}
+Creating cell 'U_scan_en_iopad_AND' in design 'ORCA'.
+Disconnecting net 's_scan_en' from pin 'scan_en_iopad/DOUT'.
+Connecting net 's_scan_en' to pin 'U_scan_en_iopad_AND/Y'.
+dc_shell> 
+dc_shell> foreach_in_collection itr $iopad_list {[114G          set flist [get_attribute [get_cells $itr] full_name][114G          set plist [get_attribute [get_pins -of [get_cell $flist] -filter "pin_direction == out"] full_name][114G          set nlist [get_attribute [get_nets -of [get_pins $plist]] full_name][114G          create_cell U_${flist}_AND [get_lib_cells */AND2X2_RVT][114G          disconnect_net $nlist [get_pins $plist][114G          connect_pin -from [get_pins $plist] -to [get_pins U_${flist}_AND/A1][114G          connect_pin -from [get_pins test_mode_iopad/DOUT] -to [get_pins U_${flist}_AND/A2][114G          connect_net $nlist [get_pins U_${flist}_AND/Y][114G          }[9A report_cell -con -ver scan_en_iopad[K[114G  [K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[9A[46G
+ 
+****************************************
+Report : cell
+        -connections
+        -verbose
+Design : ORCA
+Version: U-2022.12-SP7
+Date   : Mon Dec  4 11:50:40 2023
+****************************************
+
+
+Connections for cell 'scan_en_iopad':
+    Reference:          I1025_NS
+    Library:            saed32io_fc_ss0p95v125c_2p25v
+    Area:               8000
+    dont_touch:         TRUE           
+
+    Input Pins          Net            Net Driver Pins   Driver Pin Type
+    ----------------    ------------   ----------------  ----------------
+    PADIO               scan_en        scan_en           Input Port
+    R_EN                *Logic1*       Logic1/**logic_1**
+                                                         Logic One
+
+    Output Pins         Net            Net Load Pins     Load Pin Type
+[7m--More--[0m[A
+[K    ----------------    ------------   ----------------  ----------------
+    DOUT                n1             U_scan_en_iopad_AND/A1
+                                                         Input Pin (AND2X2_RVT)
+1
+dc_shell> report_cell -con -ver U_scan_en_iopad_AND/A1[K[K[K
+ 
+****************************************
+Report : cell
+        -connections
+        -verbose
+Design : ORCA
+Version: U-2022.12-SP7
+Date   : Mon Dec  4 11:51:11 2023
+****************************************
+
+
+Connections for cell 'U_scan_en_iopad_AND':
+    Reference:          AND2X2_RVT
+    Library:            saed32rvt_ss0p95v125c
+    Area:               2.2873
+    dont_touch:         FALSE          
+
+    Input Pins          Net            Net Driver Pins   Driver Pin Type
+    ----------------    ------------   ----------------  ----------------
+    A1                  n1             scan_en_iopad/DOUT
+                                                         Output Pin (I1025_NS)
+    A2                  s_test_mode    test_mode_iopad/DOUT
+                                                         Output Pin (I1025_NS)
+
+[7m--More--[0m[A
+[K    Output Pins         Net            Net Load Pins     Load Pin Type
+    ----------------    ------------   ----------------  ----------------
+    Y
+1
+dc_shell> set_dft_signal -view exist -type ScanClock -port {pclk sys_clk sdr_clk} -timing {45 55}
+Accepted dft signal specification for modes: all_dft
+1
+dc_shell> #Define Reset - prst_n
+dc_shell> set_dft_signal -test_mode all_dft -view existing_dft -type Reset -port prst_n -active_state 0
+Accepted dft signal specification for modes: all_dft
+1
+dc_shell> 
+dc_shell> #Define Scan Mode - test_mode
+dc_shell> set_dft_signal -test_mode all_dft -type TestMode -active_state 1 -port test_mode -view existing_dft
+Accepted dft signal specification for modes: all_dft
+1
+dc_shell> 
+dc_shell> #Define Scan Enable - scan_en
+dc_shell> set_dft_signal -test_mode all_dft -view spec -port scan_en -type ScanEnable -active_state 1 -hookup_pin  U_scan_en_iopad_AND/Y
+Accepted dft signal specification for modes: all_dft
+1
+dc_shell> 
+dc_shell> #Define Scan in -pad [5:0] Scan out - sd_A [5:0]
+dc_shell> for {set i 0} {$i < 6} {incr i} {
+[K[11G    set hookup_cell genblk2_${i}__pad_iopad
+[K[11G    set_dft_signal -view spec -port pad[$i] -type ScanDataIn -hookup_pin $hookup_cell/DOUT
+[K[11G    set hookup_cell SDRAM_A_Bus_${i}__sdram_A_iopad
+[K[11G    set_dft_signal -view spec -port sd_A[$i] -type ScanDataOut -hookup_pin $hookup_cell/DIN
+[K[11G    set_scan_path chain$i -view spec -scan_data_in pad[$i] -scan_data_out sd_A[$i]
+[K[11G}
+Accepted dft signal specification for modes: all_dft
+Accepted dft signal specification for modes: all_dft
+Accepted scan path specification for mode: Internal_scan
+Accepted dft signal specification for modes: all_dft
+Accepted dft signal specification for modes: all_dft
+Accepted scan path specification for mode: Internal_scan
+Accepted dft signal specification for modes: all_dft
+Accepted dft signal specification for modes: all_dft
+Accepted scan path specification for mode: Internal_scan
+Accepted dft signal specification for modes: all_dft
+Accepted dft signal specification for modes: all_dft
+Accepted scan path specification for mode: Internal_scan
+Accepted dft signal specification for modes: all_dft
+Accepted dft signal specification for modes: all_dft
+Accepted scan path specification for mode: Internal_scan
+Accepted dft signal specification for modes: all_dft
+Accepted dft signal specification for modes: all_dft
+Accepted scan path specification for mode: Internal_scan
+dc_shell> #Define Compression Mode signals to be used - pad[6]
+dc_shell> set_dft_signal -view spec -type TestMode -port pad[6] -active_state 1 -hookup_pin genblk1_6__pad_iopad/D OUT
+Accepted dft signal specification for modes: all_dft
+1
+dc_shell> set_dft_configuration -scan_compression enable
+Accepted dft configuration specification.
+1
+dc_shell> #configure the basic scan modes
+dc_shell> set_scan_configuration -test_mode all -chain_count 6
+Accepted scan configuration for modes: all_dft
+1
+dc_shell> set_scan_configuration -test_mode all -add_lockup true
+Accepted scan configuration for modes: all_dft
+1
+dc_shell> set_scan_configuration -test_mode all -clock_mixing mix_clocks
+Accepted scan configuration for modes: all_dft
+1
+dc_shell> set_scan_configuration -test_mode all -create_dedicated_scan_out_ports true
+Accepted scan configuration for modes: all_dft
+1
+dc_shell> set_scan_configuration -test_mode all -preserve_multibit_segment true
+Accepted scan configuration for modes: all_dft
+1
+dc_shell> set_scan_configuration -test_mode all -style multiplexed_flip_flop
+Accepted scan configuration for modes: all_dft
+1
+dc_shell> set_scan_configuration -test_mode all -internal_clocks none
+Accepted scan configuration for modes: all_dft
+1
+dc_shell> set_dft_configuration  -fix_bus enable
+Accepted dft configuration specification.
+1
+dc_shell> set_dft_configuration  -fix_bidirectional enable
+Accepted dft configuration specification.
+1
+dc_shell> 
+dc_shell> # scan 0 vs scan comp 1
+dc_shell> define_test_mode Internal_scan        -usage scan             -encoding { pad[6] 0 }
+Current test mode is 'Internal_scan'.
+1
+dc_shell> define_test_mode ScanCompression_mode -usage scan_compression -encoding { pad[6] 1 }
+Defining test mode ScanCompression_mode in view existing_dft
+Defining test mode ScanCompression_mode in view spec
+Current test mode is 'ScanCompression_mode'.
+1
+dc_shell> 
+dc_shell> #Configure DFTMAX compression option -chain count or -max_length
+dc_shell> 
+dc_shell> 
+dc_shell> 
+dc_shell> 
+dc_shell> # scan 0 vs scan comp 1
+dc_shell> define_test_mode Internal_scan        -usage scan             -encoding { pad[6] 0 }
+Current test mode is 'Internal_scan'.
+Warning: The current mode already contains encoding.  (UIT-1802)
+1
+dc_shell> define_test_mode ScanCompression_mode -usage scan_compression -encoding { pad[6] 1 }
+Current test mode is 'ScanCompression_mode'.
+Warning: The current mode already contains encoding.  (UIT-1802)
+1
+dc_shell> set_scan_compression_configuration -max_length 100 -xtolerance high
+Accepted scan compression specification for design 'ORCA'.
+1
+dc_shell> set_dft_configuration  -pipeline_scan_data  enable
+Accepted dft configuration specification.
+1
+dc_shell> set_pipeline_scan_data_configuration  -head_pipeline_clock  sys_clk  \
+[K[11G                                       -tail_pipeline_clock  sys_clk  \
+[K[11G                                       -head_pipeline_stages  1  \
+[K[11G                                       -tail_pipeline_stages  1  \
+[K[11G[9G[17G[25G[33G        -head_scan_flop true
+Accepted Pipeline configuration specification.
+1
+dc_shell> 
+dc_shell> create_test_protocol
+In mode: all_dft...
+
+Information: Starting test protocol creation. (TEST-219)
+  ...reading user specified clock signals...
+Information: Identified system/test clock port sys_clk (45.0,55.0). (TEST-265)
+Information: Identified system/test clock port pclk (45.0,55.0). (TEST-265)
+Information: Identified system/test clock port sdr_clk (45.0,55.0). (TEST-265)
+  ...reading user specified asynchronous signals...
+Information: Identified active low asynchronous control port prst_n. (TEST-266)
+1
+dc_shell> dft_drc > 2_Output/[K[K[K[K[K[K[K[K[K3_Log/[K[K[K[K[K[K4_Report/
+../           ./            01_1130_comp/ 02_1204_comp/ 
+dc_shell> dft_drc > 4_Report/02_1204_comp/pre_drc.rpt
+dc_shell> dft_drc -verbose > ./4_Report/${ver}/pre_dft_verbose.rpt
+dc_shell> dft_drc -verbose > ./4_Report/${ver}/pre_drc_verbose.rpt
+dc_shell> preview_dft -show scan_summary ./4_Report/${ver}/preview_dft.rpt
+Error: extra positional option './4_Report/02_1204_comp/preview_dft.rpt' (CMD-012)
+dc_shell> preview_dft -show scan_summary > ./4_Report/${ver}/preview_dft.rpt
+dc_shell> set compile_instance_name_prefix DFTC_
+DFTC_
+dc_shell> insert_dft
+Warning: Design 'ORCA' contains 5 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+  Information: Using test design rule information from previous dft_drc run.
+Created instance 'I_ORCA_TOP/U_SNPS_DFT_LOGIC' of design 'ORCA_dft_design'
+Architecting Scan Compression structures
+Warning: The max_length specification takes precedence over the chain_count specification for the ScanCompression_mode test mode. (TEST-1465)
+  Architecting Scan Chains
+Architecting Pipeline Structures 
+  Number of Head Pipeline Stages = 1
+  Number of Tail Pipeline Stages = 1
+Architecting scan compression mode ScanCompression_mode with base mode Internal_scan
+Architecting Load Decompressor (version 5.8)
+  Number of inputs/chains/internal modes = 6/31/4
+Architecting Unload compressor (version 5.8)
+  Number of outputs/chains = 6/31
+  Information: Compressor will have 100% x-tolerance
+* "/slowfs/dgscratch1/asic/ASIC_Project/1_FrontEnd/3_DFT/ORCA_SCCOMP_DECOMPRESSOR.v" file correctly generated *
+Writing test model file '/slowfs/dgscratch1/asic/ASIC_Project/1_FrontEnd/3_DFT/ORCA_SCCOMP_DECOMPRESSOR.ctl'...
+Loading verilog file '/slowfs/dgscratch1/asic/ASIC_Project/1_FrontEnd/3_DFT/ORCA_SCCOMP_DECOMPRESSOR.v'
+Detecting input file type automatically (-rtl or -netlist).
+Reading with Presto HDL Compiler (equivalent to -rtl option).
+Running PRESTO HDLC
+Compiling source file /slowfs/dgscratch1/asic/ASIC_Project/1_FrontEnd/3_DFT/ORCA_SCCOMP_DECOMPRESSOR.v
+
+Statistics for case statements in always block at line 27 in file
+	'/slowfs/dgscratch1/asic/ASIC_Project/1_FrontEnd/3_DFT/ORCA_SCCOMP_DECOMPRESSOR.v'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|            29            |    auto/auto     |
+===============================================
+Presto compilation completed successfully.
+Removing netlist file '/slowfs/dgscratch1/asic/ASIC_Project/1_FrontEnd/3_DFT/ORCA_SCCOMP_DECOMPRESSOR.v'...
+Removing test model file '/slowfs/dgscratch1/asic/ASIC_Project/1_FrontEnd/3_DFT/ORCA_SCCOMP_DECOMPRESSOR.ctl'...
+  Allocating blocks in 'I_ORCA_TOP/U_SNPS_DFT_LOGIC/U_decompressor_ScanCompression_mode_0_dummy'
+  Building model 'DW01_NAND2'
+  Building model 'DW01_NOT'
+* "/slowfs/dgscratch1/asic/ASIC_Project/1_FrontEnd/3_DFT/ORCA_SCCOMP_COMPRESSOR.v" file correctly generated *
+Writing test model file '/slowfs/dgscratch1/asic/ASIC_Project/1_FrontEnd/3_DFT/ORCA_SCCOMP_COMPRESSOR.ctl'...
+Loading verilog file '/slowfs/dgscratch1/asic/ASIC_Project/1_FrontEnd/3_DFT/ORCA_SCCOMP_COMPRESSOR.v'
+Detecting input file type automatically (-rtl or -netlist).
+Reading with Presto HDL Compiler (equivalent to -rtl option).
+Running PRESTO HDLC
+Compiling source file /slowfs/dgscratch1/asic/ASIC_Project/1_FrontEnd/3_DFT/ORCA_SCCOMP_COMPRESSOR.v
+
+Statistics for case statements in always block at line 35 in file
+	'/slowfs/dgscratch1/asic/ASIC_Project/1_FrontEnd/3_DFT/ORCA_SCCOMP_COMPRESSOR.v'
+===============================================
+|           Line           |  full/ parallel  |
+===============================================
+|            37            |    auto/auto     |
+===============================================
+Presto compilation completed successfully.
+Removing netlist file '/slowfs/dgscratch1/asic/ASIC_Project/1_FrontEnd/3_DFT/ORCA_SCCOMP_COMPRESSOR.v'...
+Removing test model file '/slowfs/dgscratch1/asic/ASIC_Project/1_FrontEnd/3_DFT/ORCA_SCCOMP_COMPRESSOR.ctl'...
+  Allocating blocks in 'I_ORCA_TOP/U_SNPS_DFT_LOGIC/U_compressor_ScanCompression_mode_0_dummy'
+  Inserting Scan Cells
+  Disabling Three-States
+  Routing Scan Chains
+  Routing Global Signals
+  Generating TCM logic ...
+    Generating decode logic for TCM...
+    Generating mode logic for TCM...
+  Mapping New Logic
+Warning: No negative phase latch in library for Cell I_ORCA_TOP/U_SNPS_DFT_LOGIC/LOCKUP30. The clock phase would be changed. (OPT-1231)
+Warning: No negative phase latch in library for Cell I_ORCA_TOP/U_SNPS_DFT_LOGIC/LOCKUP29. The clock phase would be changed. (OPT-1231)
+Warning: No negative phase latch in library for Cell I_ORCA_TOP/U_SNPS_DFT_LOGIC/LOCKUP28. The clock phase would be changed. (OPT-1231)
+Warning: No negative phase latch in library for Cell I_ORCA_TOP/U_SNPS_DFT_LOGIC/LOCKUP27. The clock phase would be changed. (OPT-1231)
+Warning: No negative phase latch in library for Cell I_ORCA_TOP/U_SNPS_DFT_LOGIC/LOCKUP26. The clock phase would be changed. (OPT-1231)
+Warning: No negative phase latch in library for Cell I_ORCA_TOP/U_SNPS_DFT_LOGIC/LOCKUP25. The clock phase would be changed. (OPT-1231)
+Warning: No negative phase latch in library for Cell I_ORCA_TOP/U_SNPS_DFT_LOGIC/LOCKUP24. The clock phase would be changed. (OPT-1231)
+Warning: No negative phase latch in library for Cell I_ORCA_TOP/U_SNPS_DFT_LOGIC/LOCKUP23. The clock phase would be changed. (OPT-1231)
+Warning: No negative phase latch in library for Cell I_ORCA_TOP/U_SNPS_DFT_LOGIC/LOCKUP22. The clock phase would be changed. (OPT-1231)
+Warning: No negative phase latch in library for Cell I_ORCA_TOP/U_SNPS_DFT_LOGIC/LOCKUP21. The clock phase would be changed. (OPT-1231)
+Warning: No negative phase latch in library for Cell I_ORCA_TOP/U_SNPS_DFT_LOGIC/LOCKUP20. The clock phase would be changed. (OPT-1231)
+Warning: No negative phase latch in library for Cell I_ORCA_TOP/U_SNPS_DFT_LOGIC/LOCKUP19. The clock phase would be changed. (OPT-1231)
+Warning: No negative phase latch in library for Cell I_ORCA_TOP/U_SNPS_DFT_LOGIC/LOCKUP18. The clock phase would be changed. (OPT-1231)
+Warning: No negative phase latch in library for Cell I_ORCA_TOP/U_SNPS_DFT_LOGIC/LOCKUP17. The clock phase would be changed. (OPT-1231)
+Warning: No negative phase latch in library for Cell I_ORCA_TOP/U_SNPS_DFT_LOGIC/LOCKUP16. The clock phase would be changed. (OPT-1231)
+Warning: No negative phase latch in library for Cell I_ORCA_TOP/U_SNPS_DFT_LOGIC/LOCKUP15. The clock phase would be changed. (OPT-1231)
+Warning: No negative phase latch in library for Cell I_ORCA_TOP/U_SNPS_DFT_LOGIC/LOCKUP14. The clock phase would be changed. (OPT-1231)
+Warning: No negative phase latch in library for Cell I_ORCA_TOP/U_SNPS_DFT_LOGIC/LOCKUP13. The clock phase would be changed. (OPT-1231)
+Warning: No negative phase latch in library for Cell I_ORCA_TOP/U_SNPS_DFT_LOGIC/LOCKUP12. The clock phase would be changed. (OPT-1231)
+Warning: No negative phase latch in library for Cell I_ORCA_TOP/U_SNPS_DFT_LOGIC/LOCKUP11. The clock phase would be changed. (OPT-1231)
+Warning: No negative phase latch in library for Cell I_ORCA_TOP/U_SNPS_DFT_LOGIC/LOCKUP10. The clock phase would be changed. (OPT-1231)
+Warning: No negative phase latch in library for Cell I_ORCA_TOP/U_SNPS_DFT_LOGIC/LOCKUP9. The clock phase would be changed. (OPT-1231)
+Warning: No negative phase latch in library for Cell I_ORCA_TOP/U_SNPS_DFT_LOGIC/LOCKUP8. The clock phase would be changed. (OPT-1231)
+Warning: No negative phase latch in library for Cell I_ORCA_TOP/U_SNPS_DFT_LOGIC/LOCKUP7. The clock phase would be changed. (OPT-1231)
+Warning: No negative phase latch in library for Cell I_ORCA_TOP/U_SNPS_DFT_LOGIC/LOCKUP6. The clock phase would be changed. (OPT-1231)
+Warning: No negative phase latch in library for Cell I_ORCA_TOP/U_SNPS_DFT_LOGIC/LOCKUP5. The clock phase would be changed. (OPT-1231)
+Warning: No negative phase latch in library for Cell I_ORCA_TOP/U_SNPS_DFT_LOGIC/LOCKUP4. The clock phase would be changed. (OPT-1231)
+Warning: No negative phase latch in library for Cell I_ORCA_TOP/U_SNPS_DFT_LOGIC/LOCKUP3. The clock phase would be changed. (OPT-1231)
+Warning: No negative phase latch in library for Cell I_ORCA_TOP/U_SNPS_DFT_LOGIC/LOCKUP2. The clock phase would be changed. (OPT-1231)
+Warning: No negative phase latch in library for Cell I_ORCA_TOP/U_SNPS_DFT_LOGIC/LOCKUP1. The clock phase would be changed. (OPT-1231)
+Warning: No negative phase latch in library for Cell I_ORCA_TOP/U_SNPS_DFT_LOGIC/LOCKUP. The clock phase would be changed. (OPT-1231)
+Resetting current test mode
+  Processing 'ORCA_SCCOMP_DECOMPRESSOR'
+  Processing 'ORCA_SCCOMP_COMPRESSOR'
+  Processing 'ORCA_DW01_decode_width1'
+Information: Changed wire load model for 'ORCA_SCCOMP_COMPRESSOR' from 'ForQA' to '8000'. (OPT-170)
+Information: Changed wire load model for 'ORCA_dft_design' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'SDRAM_WFIFO_DW_FIFOCTL_IF_1' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'SDRAM_WFIFO_DW_FIFOCTL_IF_0' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'SDRAM_WFIFO_DW_fifoctl_s2_sf_0' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'SDRAM_WFIFO' from '(none)' to '16000'. (OPT-170)
+Information: Changed wire load model for 'SDRAM_RFIFO_DW_FIFOCTL_IF_1_DW_FIFOCTL_IF_3' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'SDRAM_RFIFO_DW_FIFOCTL_IF_0_DW_FIFOCTL_IF_2' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'SDRAM_RFIFO_DW_fifoctl_s2_sf_0_DW_fifoctl_s2_sf_1' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'SDRAM_RFIFO' from '(none)' to '16000'. (OPT-170)
+Information: Changed wire load model for 'PCI_WFIFO_DW_FIFOCTL_IF_1_DW_FIFOCTL_IF_5' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'PCI_WFIFO_DW_FIFOCTL_IF_0_DW_FIFOCTL_IF_4' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'PCI_WFIFO_DW_fifoctl_s2_sf_0_DW_fifoctl_s2_sf_2' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'PCI_WFIFO' from '(none)' to '16000'. (OPT-170)
+Information: Changed wire load model for 'PCI_RFIFO_DW_FIFOCTL_IF_1_DW_FIFOCTL_IF_7' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'PCI_RFIFO_DW_FIFOCTL_IF_0_DW_FIFOCTL_IF_6' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'PCI_RFIFO_DW_fifoctl_s2_sf_0_DW_fifoctl_s2_sf_3' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'PCI_RFIFO' from '(none)' to '16000'. (OPT-170)
+Information: Changed wire load model for 'BLENDER' from '(none)' to '16000'. (OPT-170)
+Information: Changed wire load model for 'STACK_MEM_1' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'STACK_MEM_2' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'STACK_MEM_0' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'STACK_FSM' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'STACK_TOP' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'PRGRM_CNT' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'PRGRM_FSM' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'PRGRM_CNT_TOP' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'INSTRN_LAT' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'DATA_PATH' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'CONTROL' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'ALU' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'RISC_CORE' from '(none)' to '35000'. (OPT-170)
+Information: Changed wire load model for 'SDRAM_IF' from '(none)' to '70000'. (OPT-170)
+Information: Changed wire load model for 'CONTEXT_MEM' from '(none)' to '70000'. (OPT-170)
+Information: Changed wire load model for 'PARSER' from '(none)' to '8000'. (OPT-170)
+Information: Changed wire load model for 'PCI_CORE' from '(none)' to '70000'. (OPT-170)
+Information: Changed wire load model for 'RESET_BLOCK' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'ORCA_TOP' from '(none)' to '280000'. (OPT-170)
+Information: Updating design information... (UID-85)
+Warning: Design 'ORCA' contains 4 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+Warning: Design 'ORCA' contains 4 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+
+                                  TOTAL                                      
+   ELAPSED            WORST NEG   SETUP    DESIGN                            
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT         
+  --------- --------- --------- --------- --------- -------------------------
+    0:00:05 1052824.1      0.00       0.0 22757938.9                          
+    0:00:05 1052824.1      0.00       0.0 22757938.9                          
+    0:00:05 1052828.2      0.00       0.0 22746974.0                          
+    0:00:05 1052828.2      0.00       0.0 22746974.0                          
+    0:00:05 1052830.2      0.00       0.0 22746988.4                          
+    0:00:05 1052835.3      0.00       0.0 22717130.5                          
+    0:00:05 1052841.6      0.00       0.0 22672776.4                          
+    0:00:05 1052848.0      0.00       0.0 22628422.3                          
+    0:00:05 1052855.6      0.00       0.0 22570041.4                          
+    0:00:05 1052869.6      0.00       0.0 18673735.0                          
+    0:00:05 1052873.7      0.00       0.0 18673733.9                          
+    0:00:05 1052877.7      0.00       0.0 18673732.3                          
+    0:00:05 1052881.8      0.00       0.0 18673724.0                          
+
+1
+dc_shell> 
+dc_shell> current_test_mode Internal_scan
+Current test mode is set to 'Internal_scan'.
+1
+dc_shell> dft_drc -verbose      > ./4_Report/${ver}/insert_drc_internal.dft
+dc_shell> #report dft drc for compression scan mode
+dc_shell> current_test_mode ScanCompression_mode
+Current test mode is set to 'ScanCompression_mode'.
+1
+dc_shell> _
+Error: ambiguous command '_' matched 2 commands:
+	(_generate_def_comp_href, _get_related_supply_set) (CMD-006)
+dc_shell> dft_drc -verbose      > ./4_Report/${ver}/insert_drc_compress.dft
+dc_shell> change_names -rule verilog -hierarchy
+Warning: The specified replacement character (_) is conflicting with the specified allowed or restricted character.   (UCN-4)
+1
+dc_shell> write_test_protocol -test_mode Internal_scan        -out ./2_Output/${ver}/scan_internal.spf -names veri log
+Writing test protocol file '/slowfs/dgscratch1/asic/ASIC_Project/1_FrontEnd/3_DFT/2_Output/02_1204_comp/scan_internal.spf' for mode 'Internal_scan'...
+1
+dc_shell> write_test_protocol -test_mode ScanCompression_mode -out ./2_Output/${ver}/scan_comp.spf     -names veri log
+Writing test protocol file '/slowfs/dgscratch1/asic/ASIC_Project/1_FrontEnd/3_DFT/2_Output/02_1204_comp/scan_comp.spf' for mode 'ScanCompression_mode'...
+1
+dc_shell> write_scan_def  -out ./2_Output/${ver}/scan.def 
+1
+dc_shell> write -f verilog -h -o ./2_Output/${ver}/ORCA_scan_comp.v
+Writing verilog file '/slowfs/dgscratch1/asic/ASIC_Project/1_FrontEnd/3_DFT/2_Output/02_1204_comp/ORCA_scan_comp.v'.
+1
+dc_shell> write -format ddc -hierarchy -output ./2_Output/${ver}/ORCA_scan_comp.ddc
+Writing ddc file './2_Output/02_1204_comp/ORCA_scan_comp.ddc'.
+1
+dc_shell> current_test_mode Internal_scan
+Current test mode is set to 'Internal_scan'.
+1
+dc_shell> report_scan_configuration > 4_Report/${ver}/scan_config_internal.rpt
+dc_shell> report_dft_signal -view exist > 4_Report/${ver}/dft_signals_internal.rpt
+dc_shell> report_dft_signal -view spec >> 4_Report/${ver}/dft_signals_internal.rpt
+dc_shell> report_scan_path -view existing_dft -chain all > 4_Report/${ver}/scan_chains_internal.rpt
+dc_shell> report_scan_path -view existing_dft -cell all > 4_Report/${ver}/scan_cells_internal.rpt
+dc_shell> report_scan_path -view existing_dft -chain all > 4_Report/${ver}/scan_chains_internal.rpt
+dc_shell> report_scan_path -view existing_dft -cell all > 4_Report/${ver}/scan_cells_internal.rpt
+dc_shell> 
+dc_shell> current_test_mode ScanCompression_mode
+Current test mode is set to 'ScanCompression_mode'.
+1
+dc_shell> report_scan_configuration > 4_Report/${ver}/scan_config_comp.rpt
+dc_shell> report_dft_signal -view exist > 4_Report/${ver}/dft_signals_comp.rpt
+dc_shell> report_dft_signal -view spec >> 4_Report/${ver}/dft_signals_comp.rpt
+dc_shell> report_scan_path -view existing_dft -chain all > 4_Report/${ver}/scan_chains_comp.rpt
+dc_shell> report_scan_path -view existing_dft -cell all > 4_Report/${ver}/scan_cells_comp.rpt
+dc_shell> report_reference -nosplit      > ./4_Report/${ver}/ORCA_comp.ref
+dc_shell> report_net -nosplit            > ./4_Report/${ver}/ORCA_comp.net
+dc_shell> report_cell -nosplit           > ./4_Report/${ver}/ORCA_comp.cell
+dc_shell> report_qor                     > ./4_Report/${ver}/ORCA_comp.qor
+dc_shell> report_disable_timing -nosplit > ./4_Report/${ver}/ORCA_comp.timing_loop
+dc_shell> report_resources -nosplit      > ./4_Report/${ver}/ORCA_comp.res
+dc_shell> report_area -h > ./4_Report/${ver}/ORCA_comp.area[11G[Kquit
+
+Memory usage for this session 252 Mbytes.
+Memory usage for this session including child processes 252 Mbytes.
+CPU usage for this session 45 seconds ( 0.01 hours ).
+Elapsed time for this session 100622 seconds ( 27.95 hours ).
+
+Thank you...

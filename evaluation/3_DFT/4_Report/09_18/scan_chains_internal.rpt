@@ -1,0 +1,35 @@
+ 
+****************************************
+Report : Scan path
+Design : ORCA
+Version: V-2023.12-SP5-5
+Date   : Thu Sep 18 14:56:15 2025
+****************************************
+
+========================================
+TEST MODE: Internal_scan
+VIEW     : Existing DFT
+========================================
+
+========================================
+AS SPECIFIED BY USER
+========================================
+
+
+========================================
+AS BUILT BY insert_dft
+========================================
+
+Scan_path    Len   ScanDataIn  ScanDataOut ScanEnable  MasterClock SlaveClock
+-----------  ----- ----------- ----------- ----------- ----------- -----------
+I chain0     502   pad[0]      sd_A[0]     scan_en     sdr_clk     -
+I chain1     501   pad[1]      sd_A[1]     scan_en     sdr_clk     -
+                                           -           pclk        -
+I chain2     501   pad[2]      sd_A[2]     scan_en     pclk        -
+I chain3     501   pad[3]      sd_A[3]     scan_en     pclk        -
+                                           -           sdr_clk     -
+I chain4     501   pad[4]      sd_A[4]     scan_en     sdr_clk     -
+                                           -           sys_clk     -
+I chain5     501   pad[5]      sd_A[5]     scan_en     sys_clk     -
+
+1

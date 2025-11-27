@@ -1,0 +1,133 @@
+ 
+****************************************
+Report : cell
+Design : ORCA
+Version: V-2023.12-SP5-5
+Date   : Thu Sep 18 17:28:32 2025
+****************************************
+
+Attributes:
+    b - black box (unknown)
+    d - dont_touch
+    h - hierarchical
+    n - noncombinational
+    r - removable
+    u - contains unmapped logic
+
+Cell                      Reference       Library             Area  Attributes
+--------------------------------------------------------------------------------
+I_CLK_SOURCE_PCLK         NBUFFX4_RVT     saed32rvt_ss0p95v125c 2.541440
+I_CLK_SOURCE_SDRAM_CLK    NBUFFX4_RVT     saed32rvt_ss0p95v125c 2.541440
+I_CLK_SOURCE_SYS_2x_CLK   NBUFFX4_RVT     saed32rvt_ss0p95v125c 2.541440
+I_CLK_SOURCE_SYS_CLK      NBUFFX4_RVT     saed32rvt_ss0p95v125c 2.541440
+I_CLOCK_GEN               CLOCK_GEN                       10913.433346 b, h
+I_ORCA_TOP                ORCA_TOP                        233858.577451 b, h, n
+PCI_BE_Bus_0__pc_be_iopad B12I1025_NS     saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+PCI_BE_Bus_1__pc_be_iopad B12I1025_NS     saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+PCI_BE_Bus_2__pc_be_iopad B12I1025_NS     saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+PCI_BE_Bus_3__pc_be_iopad B12I1025_NS     saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+SDRAM_A_Bus_0__sdram_A_iopad D8I1025_NS   saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+SDRAM_A_Bus_1__sdram_A_iopad D8I1025_NS   saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+SDRAM_A_Bus_2__sdram_A_iopad D8I1025_NS   saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+SDRAM_A_Bus_3__sdram_A_iopad D8I1025_NS   saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+SDRAM_A_Bus_4__sdram_A_iopad D8I1025_NS   saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+SDRAM_A_Bus_5__sdram_A_iopad D8I1025_NS   saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+SDRAM_A_Bus_6__sdram_A_iopad D8I1025_NS   saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+SDRAM_A_Bus_7__sdram_A_iopad D8I1025_NS   saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+SDRAM_A_Bus_8__sdram_A_iopad D8I1025_NS   saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+SDRAM_A_Bus_9__sdram_A_iopad D8I1025_NS   saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+SDRAM_BWS_Bus_0__sdram_BWS_iopad D8I1025_NS saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+SDRAM_BWS_Bus_1__sdram_BWS_iopad D8I1025_NS saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+SDRAM_DQ_Bus_0__sdram_DQ_iopad B16I1025_NS saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+SDRAM_DQ_Bus_1__sdram_DQ_iopad B16I1025_NS saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+SDRAM_DQ_Bus_2__sdram_DQ_iopad B16I1025_NS saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+SDRAM_DQ_Bus_3__sdram_DQ_iopad B16I1025_NS saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+SDRAM_DQ_Bus_4__sdram_DQ_iopad B16I1025_NS saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+SDRAM_DQ_Bus_5__sdram_DQ_iopad B16I1025_NS saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+SDRAM_DQ_Bus_6__sdram_DQ_iopad B16I1025_NS saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+SDRAM_DQ_Bus_7__sdram_DQ_iopad B16I1025_NS saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+SDRAM_DQ_Bus_8__sdram_DQ_iopad B16I1025_NS saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+SDRAM_DQ_Bus_9__sdram_DQ_iopad B16I1025_NS saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+SDRAM_DQ_Bus_10__sdram_DQ_iopad B16I1025_NS saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+SDRAM_DQ_Bus_11__sdram_DQ_iopad B16I1025_NS saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+SDRAM_DQ_Bus_12__sdram_DQ_iopad B16I1025_NS saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+SDRAM_DQ_Bus_13__sdram_DQ_iopad B16I1025_NS saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+SDRAM_DQ_Bus_14__sdram_DQ_iopad B16I1025_NS saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+SDRAM_DQ_Bus_15__sdram_DQ_iopad B16I1025_NS saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+U31                       INVX2_RVT       saed32rvt_ss0p95v125c 1.524864
+U32                       INVX2_RVT       saed32rvt_ss0p95v125c 1.524864
+U33                       INVX2_RVT       saed32rvt_ss0p95v125c 1.524864
+U34                       INVX2_RVT       saed32rvt_ss0p95v125c 1.524864
+U35                       INVX2_RVT       saed32rvt_ss0p95v125c 1.524864
+U36                       INVX2_RVT       saed32rvt_ss0p95v125c 1.524864
+U37                       INVX2_RVT       saed32rvt_ss0p95v125c 1.524864
+U38                       INVX2_RVT       saed32rvt_ss0p95v125c 1.524864
+U39                       INVX2_RVT       saed32rvt_ss0p95v125c 1.524864
+U40                       INVX2_RVT       saed32rvt_ss0p95v125c 1.524864
+U41                       INVX2_RVT       saed32rvt_ss0p95v125c 1.524864
+U42                       INVX2_RVT       saed32rvt_ss0p95v125c 1.524864
+U43                       INVX2_RVT       saed32rvt_ss0p95v125c 1.524864
+U44                       INVX2_RVT       saed32rvt_ss0p95v125c 1.524864
+U45                       INVX2_RVT       saed32rvt_ss0p95v125c 1.524864
+U46                       INVX2_RVT       saed32rvt_ss0p95v125c 1.524864
+U47                       INVX2_RVT       saed32rvt_ss0p95v125c 1.524864
+U48                       INVX8_RVT       saed32rvt_ss0p95v125c 3.049728
+U49                       INVX2_RVT       saed32rvt_ss0p95v125c 1.524864
+U50                       NAND2X0_RVT     saed32rvt_ss0p95v125c 1.524864
+U51                       INVX1_RVT       saed32rvt_ss0p95v125c 1.270720
+U52                       NBUFFX32_RVT    saed32rvt_ss0p95v125c 10.674048
+U53                       NBUFFX32_RVT    saed32rvt_ss0p95v125c 10.674048
+U54                       NBUFFX32_RVT    saed32rvt_ss0p95v125c 10.674048
+U55                       NBUFFX32_RVT    saed32rvt_ss0p95v125c 10.674048
+U56                       NBUFFX32_RVT    saed32rvt_ss0p95v125c 10.674048
+U57                       INVX2_RVT       saed32rvt_ss0p95v125c 1.524864
+U58                       INVX2_RVT       saed32rvt_ss0p95v125c 1.524864
+U59                       INVX2_RVT       saed32rvt_ss0p95v125c 1.524864
+U60                       INVX2_RVT       saed32rvt_ss0p95v125c 1.524864
+U61                       INVX2_RVT       saed32rvt_ss0p95v125c 1.524864
+U62                       INVX2_RVT       saed32rvt_ss0p95v125c 1.524864
+U63                       INVX2_RVT       saed32rvt_ss0p95v125c 1.524864
+U_IOPOWER                 IOPOWER                         240000.000000 b, h
+U_scan_en_iopad_AND       AND2X2_RVT      saed32rvt_ss0p95v125c 2.287296
+genblk1_6__pad_iopad      B12I1025_NS     saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+genblk1_7__pad_iopad      B12I1025_NS     saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+genblk1_8__pad_iopad      B12I1025_NS     saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+genblk1_9__pad_iopad      B12I1025_NS     saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+genblk1_10__pad_iopad     B12I1025_NS     saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+genblk1_11__pad_iopad     B12I1025_NS     saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+genblk1_12__pad_iopad     B12I1025_NS     saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+genblk1_13__pad_iopad     B12I1025_NS     saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+genblk1_14__pad_iopad     B12I1025_NS     saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+genblk1_15__pad_iopad     B12I1025_NS     saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+genblk2_0__pad_iopad      B12I1025_NS     saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+genblk2_1__pad_iopad      B12I1025_NS     saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+genblk2_2__pad_iopad      B12I1025_NS     saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+genblk2_3__pad_iopad      B12I1025_NS     saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+genblk2_4__pad_iopad      B12I1025_NS     saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+genblk2_5__pad_iopad      B12I1025_NS     saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+pclk_iopad                I1025_NS        saed32io_fc_ss0p95v125c_2p25v 8000.000000 d
+pdevsel_n_iopad           B12I1025_NS     saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+pframe_n_iopad            B12I1025_NS     saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+pgnt_n_iopad              I1025_NS        saed32io_fc_ss0p95v125c_2p25v 8000.000000 d
+pidsel_iopad              I1025_NS        saed32io_fc_ss0p95v125c_2p25v 8000.000000 d
+pirdy_n_iopad             B12I1025_NS     saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+pm66en_iopad              I1025_NS        saed32io_fc_ss0p95v125c_2p25v 8000.000000 d
+powersave_iopad           I1025_NS        saed32io_fc_ss0p95v125c_2p25v 8000.000000 d
+ppar_iopad                B12I1025_NS     saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+pperr_n_iopad             B12I1025_NS     saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+preq_n_iopad              D8I1025_NS      saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+prst_n_iopad              I1025_NS        saed32io_fc_ss0p95v125c_2p25v 8000.000000 d
+pserr_n_iopad             B12I1025_NS     saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+pstop_n_iopad             B12I1025_NS     saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+ptrdy_n_iopad             B12I1025_NS     saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+scan_en_iopad             I1025_NS        saed32io_fc_ss0p95v125c_2p25v 8000.000000 d
+sdr_clk_iopad             I1025_NS        saed32io_fc_ss0p95v125c_2p25v 8000.000000 d
+sdram_CK_iopad            D8I1025_NS      saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+sdram_CKn_iopad           D8I1025_NS      saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+sdram_LD_iopad            D8I1025_NS      saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+sdram_RW_iopad            D8I1025_NS      saed32io_fc_ss0p95v125c_2p25v 8000.000000 d, n
+sys_clk_iopad             I1025_NS        saed32io_fc_ss0p95v125c_2p25v 8000.000000 d
+test_mode_iopad           I1025_NS        saed32io_fc_ss0p95v125c_2p25v 8000.000000 d
+--------------------------------------------------------------------------------
+Total 112 cells                                           1052881.801006
+1

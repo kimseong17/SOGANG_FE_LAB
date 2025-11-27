@@ -1,0 +1,5 @@
+ port_name         constraint_value
+ ----------------  ---------------
+ scan_en             0
+ test_mode           1
+ pad[6]              1
